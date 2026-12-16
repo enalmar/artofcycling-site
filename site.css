@@ -54,11 +54,17 @@ section, .mode-panel, [id] { scroll-margin-top: 84px; }
 .hero-title { font-size: clamp(1.9rem, 4.6vw, 3.6rem); margin-top: 22px; text-shadow: 0 6px 30px rgba(0,0,0,.45); }
 .hero-sub { font-size: clamp(1.05rem, 2vw, 1.35rem); opacity: .92; margin-top: 12px; text-shadow: 0 3px 16px rgba(0,0,0,.5); }
 .hero-ctas { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: center; margin-top: 34px; }
-.appstore-badge { position: relative; display: inline-block; text-decoration: none; }
-.appstore-badge img { height: 58px; width: auto; }
+.appstore-badge { position: relative; display: inline-flex; flex-direction: column; align-items: center; gap: 9px; text-decoration: none; }
+.appstore-badge img { display: block; height: 58px; width: auto; }
 .appstore-badge.big img { height: 66px; }
-.appstore-badge .soon { position: absolute; top: -10px; right: -12px; font-family: var(--ui); font-weight: 600; font-size: .7rem; letter-spacing: .06em; text-transform: uppercase;
-  background: var(--coral-500); color: #fff; padding: 3px 9px; border-radius: 999px; box-shadow: 0 4px 12px rgba(0,0,0,.25); }
+a.appstore-badge { transition: transform .2s; }
+a.appstore-badge:hover { transform: translateY(-2px); }
+.appstore-badge.is-soon { cursor: default; }
+.appstore-badge .soon { display: inline-flex; align-items: center; gap: 7px; font-family: var(--ui); font-weight: 600; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase;
+  color: #fff; background: rgba(6,37,44,.55); border: 1px solid rgba(255,255,255,.28); padding: 4px 12px 4px 10px; border-radius: 999px; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); white-space: nowrap; }
+.appstore-badge .soon i { width: 7px; height: 7px; border-radius: 50%; background: var(--gold-400); box-shadow: 0 0 0 3px rgba(246,185,66,.25); }
+.hero-ctas { align-items: flex-start; }
+.hero-ctas .btn { min-height: 58px; }
 .btn { display: inline-flex; align-items: center; gap: 10px; font-family: var(--ui); font-weight: 600; font-size: 1.05rem; border-radius: 999px; padding: 14px 24px; cursor: pointer; border: 0; text-decoration: none; }
 .btn-glass { color: #fff; background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.3); backdrop-filter: blur(10px); }
 .btn-glass:hover { background: rgba(255,255,255,.24); }

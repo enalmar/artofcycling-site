@@ -3,12 +3,18 @@
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // The App Store link goes here once the app is approved (every [data-appstore] link uses it).
+  // The App Store link goes here once the app is approved. Until then the badges are plain pictures with a
+  // "Coming soon" label (not links), and the nav button points down to the download section.
   const APP_STORE_URL = '';
-  if (APP_STORE_URL) $$('[data-appstore]').forEach(a => {
-    a.href = APP_STORE_URL; a.querySelectorAll('.soon').forEach(s => s.remove());
-    a.closest('.nav') && (a.innerHTML = 'App Store');
-  });
+  if (APP_STORE_URL) {
+    $$('[data-appstore-badge]').forEach(d => {
+      const a = document.createElement('a');
+      a.className = d.className.replace('is-soon', '').trim(); a.href = APP_STORE_URL;
+      a.setAttribute('aria-label', 'Download Art of Cycling on the App Store');
+      a.append($('img', d)); d.replaceWith(a);
+    });
+    $$('[data-appstore]').forEach(a => { a.href = APP_STORE_URL; a.textContent = 'App Store'; });
+  }
 
   const nav = $('#nav');
   const onScroll = () => nav.classList.toggle('solid', window.scrollY > 40);
