@@ -3,9 +3,9 @@
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // The App Store link goes here once the app is approved. Until then the badges are plain pictures with a
-  // "Coming soon" label (not links), and the nav button points down to the download section.
-  const APP_STORE_URL = '';
+  // The App Store link (live since 2026-12-17). The badges and the nav button carry it in the HTML too; this keeps any
+  // badge still marked "Coming soon" in step.
+  const APP_STORE_URL = 'https://apps.apple.com/app/id6846195700';
   if (APP_STORE_URL) {
     $$('[data-appstore-badge]').forEach(d => {
       const a = document.createElement('a');

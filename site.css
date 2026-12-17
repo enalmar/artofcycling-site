@@ -222,6 +222,8 @@ html[data-mode="power"] .mode-rhythm:hover, html[data-mode="rhythm"] .mode-power
 
 .folk { padding: 110px 24px; background: var(--cream-50); }
 .folk-grid { grid-template-columns: 1fr 1.15fr; }
+.pets { background: linear-gradient(180deg, var(--cream-100), #fdf3e4); }
+@media (min-width: 1001px) { .pets .folk-grid { grid-template-columns: 1.15fr 1fr; } }
 
 .easy { padding: 100px 24px 60px; background: linear-gradient(180deg, #eef6ea, var(--cream-100)); }
 .easy-grid { max-width: var(--wrap); margin: 46px auto 0; display: grid; grid-template-columns: 1.4fr 1fr 1fr; grid-template-rows: auto auto; gap: 18px; }
