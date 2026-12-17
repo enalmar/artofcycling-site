@@ -76,7 +76,6 @@ a.appstore-badge:hover { transform: translateY(-2px); }
 .world-head .eyebrow { font-size: .95rem; }
 .world-title { font-size: clamp(2.6rem, 7.4vw, 6rem); line-height: 1.02; letter-spacing: -0.02em; color: var(--ink-900); }
 .world-title em { color: var(--coral-500); }
-.world-sub { font-size: clamp(1.05rem, 2vw, 1.3rem); color: var(--ink-700); max-width: 660px; margin: 24px auto 0; }
 .modes .mode-pick { margin-top: 60px; }
 .mode-points { display: grid; gap: 8px; margin-top: 4px; padding-top: 14px; border-top: 1px solid var(--cream-300); }
 .mode-points > span { position: relative; padding-left: 26px; color: var(--ink-700); font-size: .98rem; }
