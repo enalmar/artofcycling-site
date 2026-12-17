@@ -47,8 +47,6 @@ section, .mode-panel, [id] { scroll-margin-top: 84px; }
 .hero-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .hero-scrim { position: absolute; inset: 0; background: radial-gradient(ellipse at center, rgba(6,37,44,.12) 0%, rgba(6,37,44,.5) 70%), linear-gradient(180deg, rgba(6,37,44,.35) 0%, rgba(6,37,44,0) 30%, rgba(6,37,44,.75) 100%); }
 .hero-inner { position: relative; display: flex; flex-direction: column; align-items: center; }
-.hero-pill { display: inline-flex; align-items: center; gap: 10px; font-family: var(--ui); font-weight: 500; padding: 8px 16px; border-radius: 999px; background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.22); backdrop-filter: blur(10px); margin-bottom: 26px; }
-.hero-pill .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold-400); box-shadow: 0 0 0 4px rgba(246,185,66,.25); }
 .hero-logo { width: min(560px, 86vw); filter: drop-shadow(0 18px 36px rgba(6,24,30,.55)); animation: float 6s ease-in-out infinite; }
 @keyframes float { 50% { transform: translateY(-7px); } }
 .hero-title { font-size: clamp(1.9rem, 4.6vw, 3.6rem); margin-top: 22px; text-shadow: 0 6px 30px rgba(0,0,0,.45); }
@@ -73,16 +71,13 @@ a.appstore-badge:hover { transform: translateY(-2px); }
 @keyframes scroll { 70% { transform: translateY(12px); opacity: 0; } 100% { opacity: 0; } }
 
 /* choose your mode */
-.modes { padding: 0 24px 90px; background: var(--cream-100); }
-.world-hero { position: relative; margin: 0 -24px; min-height: min(78svh, 760px); display: grid; place-items: center; text-align: center; overflow: hidden; background: var(--teal-950); color: #fff; padding: 110px 24px 120px; }
-.world-hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; }
-.world-hero-scrim { position: absolute; inset: 0; background: radial-gradient(ellipse at center, rgba(6,37,44,.30) 0%, rgba(6,37,44,.62) 75%), linear-gradient(180deg, rgba(6,37,44,.25) 0%, rgba(6,37,44,0) 35%, rgba(255,247,230,0) 82%, var(--cream-100) 100%); }
-.world-hero-inner { position: relative; display: flex; flex-direction: column; align-items: center; max-width: 900px; }
-.world-hero .eyebrow { font-size: .95rem; text-shadow: 0 2px 12px rgba(0,0,0,.5); }
-.world-title { font-size: clamp(2.6rem, 7.4vw, 6rem); line-height: 1.02; letter-spacing: -0.02em; text-shadow: 0 8px 40px rgba(0,0,0,.5); }
-.world-title em { color: var(--gold-400); }
-.world-sub { font-size: clamp(1.05rem, 2vw, 1.35rem); max-width: 660px; margin-top: 22px; opacity: .94; text-shadow: 0 3px 16px rgba(0,0,0,.55); }
-.modes .mode-pick { position: relative; margin-top: -70px; }
+.modes { padding: 130px 24px 90px; background: var(--cream-100); }
+.world-head { max-width: 980px; margin: 0 auto; text-align: center; }
+.world-head .eyebrow { font-size: .95rem; }
+.world-title { font-size: clamp(2.6rem, 7.4vw, 6rem); line-height: 1.02; letter-spacing: -0.02em; color: var(--ink-900); }
+.world-title em { color: var(--coral-500); }
+.world-sub { font-size: clamp(1.05rem, 2vw, 1.3rem); color: var(--ink-700); max-width: 660px; margin: 24px auto 0; }
+.modes .mode-pick { margin-top: 60px; }
 .mode-points { display: grid; gap: 8px; margin-top: 4px; padding-top: 14px; border-top: 1px solid var(--cream-300); }
 .mode-points > span { position: relative; padding-left: 26px; color: var(--ink-700); font-size: .98rem; }
 .mode-points > span::before { content: ""; position: absolute; left: 2px; top: .52em; width: 13px; height: 7px; border-left: 3px solid var(--acc); border-bottom: 3px solid var(--acc); transform: rotate(-45deg); }
@@ -390,7 +385,7 @@ html[data-mode="power"] .mode-rhythm:hover, html[data-mode="rhythm"] .mode-power
   .easy-pet { grid-column: auto; }
   .mode-body { padding: 22px 22px 24px; }
   .p-intro, .tap, .music, .cards, .folk, .easy { padding-top: 80px; }
-  .world-hero { min-height: 0; padding: 96px 22px 110px; }
+  .modes { padding-top: 90px; }
   .tapper { padding: 24px 16px 22px; }
   .tapper-stage { gap: 10px; }
   .tapper-flow b { min-width: 0; }
