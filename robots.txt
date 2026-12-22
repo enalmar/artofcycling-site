@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://artofcycling.enalmar.uk/sitemap.xml
