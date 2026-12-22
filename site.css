@@ -10,7 +10,7 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; background: var(--cream-100); color: var(--ink-900); font-family: var(--body); -webkit-font-smoothing: antialiased; }
 body { overflow-x: hidden; line-height: 1.6; }
-img { display: block; max-width: 100%; }
+img { display: block; max-width: 100%; height: auto; }
 a { color: inherit; }
 h1, h2, h3 { font-family: var(--display); line-height: 1.12; letter-spacing: -0.01em; }
 h2 { font-size: clamp(2rem, 4.4vw, 3.4rem); }
