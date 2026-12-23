@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Art of Cycling: an indoor cycling game for iPhone and iPad</title>
-  <meta name="description" content="An indoor cycling game for your smart trainer, or just your thumbs. Ride four hand-made islands, with workouts and plans set to your FTP. No subscription.">
+  <title>Art of Cycling: an open-world cycling game for iPhone and iPad</title>
+  <meta name="description" content="An open-world cycling game for iPhone and iPad. Ride four hand-made islands with one thumb, or on your own bike with a smart trainer. No subscription.">
 <meta name="apple-itunes-app" content="app-id=6846195700">
 <link rel="canonical" href="https://artofcycling.enalmar.uk/">
   <meta property="og:title" content="Art of Cycling: ride four hand-made islands" />
-  <meta property="og:description" content="Ride on your smart trainer, or tap your own rhythm with no trainer at all. On iPhone and iPad." />
+  <meta property="og:description" content="Cruise with one thumb, or ride your own bike on a smart trainer. On iPhone and iPad." />
   <meta property="og:image" content="https://artofcycling.enalmar.uk/assets/shots/og.jpg" />
   <meta property="og:url" content="https://artofcycling.enalmar.uk/" />
   <meta property="og:type" content="website" />
@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Arvo:wght@700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="site.css?v=4" />
+  <link rel="stylesheet" href="site.css?v=5" />
   <script>document.documentElement.className = 'js';</script>
 <script type="application/ld+json">
 {
@@ -27,7 +27,7 @@
  "name": "Art of Cycling",
  "applicationCategory": "GameApplication",
  "operatingSystem": "iOS 18.0 or later",
- "description": "An indoor cycling game for your smart trainer, or just your thumbs. Ride four hand-made islands, with workouts and plans set to your FTP. No subscription.",
+ "description": "An open-world cycling game for iPhone and iPad. Ride four hand-made islands with one thumb, or on your own bike with a smart trainer. No subscription.",
  "url": "https://artofcycling.enalmar.uk/",
  "image": "https://artofcycling.enalmar.uk/assets/shots/og.jpg",
  "downloadUrl": "https://apps.apple.com/app/id6846195700",
@@ -55,9 +55,9 @@
     <a href="#ftp" data-mode="power">Fitness</a>
     <a href="#plans" data-mode="power">Plans</a>
     <a href="#setup" data-mode="power">Your setup</a>
-    <a href="#tap" data-mode="rhythm">Tap &amp; flow</a>
-    <a href="#music" data-mode="rhythm">Music</a>
-    <a href="#islanders" data-mode="rhythm">Islanders</a>
+    <a href="#controls" data-mode="cruise">How it plays</a>
+    <a href="#music" data-mode="cruise">Music</a>
+    <a href="#islanders" data-mode="cruise">Islanders</a>
     <a href="#islands">The islands</a>
     <a href="#gallery">Gallery</a>
   </nav>
@@ -74,7 +74,7 @@
   <div class="hero-inner">
     <img class="hero-logo" src="assets/logo.png" alt="Art of Cycling" width="1111" height="519" />
     <h1 class="hero-title">Four hand-made islands <br />to ride.</h1>
-    <p class="hero-sub">On your own bike and smart trainer, or with nothing but your thumbs.</p>
+    <p class="hero-sub">With one thumb, or on your own bike and a smart trainer.</p>
     <div class="hero-ctas">
       <a class="appstore-badge" href="https://apps.apple.com/app/id6846195700" aria-label="Download Art of Cycling on the App Store">
         <img src="assets/appstore-badge.svg" alt="Download on the App Store" width="120" height="40" />
@@ -109,18 +109,18 @@
         <span class="mode-go">Read about Power Ride <i aria-hidden="true">→</i></span>
       </span>
     </a>
-    <a class="mode-card mode-rhythm" href="#rhythm" data-pick="rhythm" aria-describedby="rhythmSum">
-      <span class="mode-img"><img src="assets/modes/rhythm.jpg" alt="Rhythm Ride: thumb pads on either side of the screen, 87 rpm and the flow meter at Soaring, riding through Mossbrook at golden hour" width="1440" height="1080" /></span>
+    <a class="mode-card mode-cruise" href="#cruise" data-pick="cruise" aria-describedby="cruiseSum">
+      <span class="mode-img"><img src="assets/modes/cruise.jpg" alt="Riding a cobbled village street at dusk with a dog in the basket" width="1200" height="900" /></span>
       <span class="mode-body">
         <span class="mode-tag">Mode 2 · No trainer needed</span>
-        <span class="mode-name">Rhythm Ride</span>
-        <span class="mode-sum" id="rhythmSum">A calm game for the sofa. Tap your own tempo with your thumbs, let the music follow, and wander the islands without a care.</span>
+        <span class="mode-name">Chill Cruise</span>
+        <span class="mode-sum" id="cruiseSum">One button, one stick. Hold to ride, steer with your thumb, and see where the road goes.</span>
         <span class="mode-points">
-          <span><b>Pedal with your thumbs.</b> Keep a steady beat and the flow builds, and the music builds with it.</span>
+          <span><b>Easy to pick up.</b> Push the stick to sprint, or tuck in behind another rider to save energy.</span>
           <span><b>Wander and collect.</b> Postcards, islanders to befriend, parcels to deliver and pets to bring along.</span>
-          <span><b>You need</b> just an iPhone, an iPad or a gamepad.</span>
+          <span><b>You need</b> just an iPhone or an iPad. Gamepads and keyboards work too.</span>
         </span>
-        <span class="mode-go">Read about Rhythm Ride <i aria-hidden="true">→</i></span>
+        <span class="mode-go">Read about Chill Cruise <i aria-hidden="true">→</i></span>
       </span>
     </a>
   </div>
@@ -140,7 +140,7 @@
           <li>Gradient and road surface sent to your trainer as you ride</li>
           <li>ERG workouts, FTP tests, programmes and races, all set to your FTP</li>
           <li>Power, cadence and heart rate on screen, with your gears on the bars</li>
-          <li>The music and the flow meter follow your legs too</li>
+          <li>Each island's songs play while you pedal and fade away when you stop</li>
         </ul>
       </div>
       <!-- PHOTO SLOT (owner's photo to come): the game running on the owner's own iPad, mounted on their own Zwift Ride.
@@ -260,65 +260,49 @@
     <p class="setup-note reveal">Only the KICKR CORE has been ridden for real so far. The rest follow the published Bluetooth standards, and we are testing them now: write to <a href="mailto:support@enalmar.uk">support@enalmar.uk</a> if anything misbehaves.</p>
   </section>
 
-  <aside class="switch-card switch-to-rhythm" aria-label="Switch to Rhythm Ride">
+  <aside class="switch-card switch-to-cruise" aria-label="Switch to Chill Cruise">
     <div>
       <p class="eyebrow">No trainer tonight?</p>
-      <h2>Rhythm Ride plays with your thumbs.</h2>
-      <p>Tap your own tempo, collect postcards and meet the islanders, from the sofa. Workouts, FTP tests and races wait for the trainer.</p>
+      <h2>Chill Cruise needs one thumb.</h2>
+      <p>Hold to ride, steer with the stick, collect postcards and meet the islanders, from the sofa.</p>
     </div>
-    <a class="btn btn-teal" href="#rhythm" data-pick="rhythm">See Rhythm Ride <i aria-hidden="true">→</i></a>
+    <a class="btn btn-teal" href="#cruise" data-pick="cruise">See Chill Cruise <i aria-hidden="true">→</i></a>
   </aside>
 </div>
 
-<!-- ============================ RHYTHM RIDE ============================ -->
-<div class="mode-panel panel-rhythm" id="rhythm" data-panel="rhythm" tabindex="-1" aria-labelledby="rhythmTitle">
+<!-- ============================ CHILL CRUISE ============================ -->
+<div class="mode-panel panel-cruise" id="cruise" data-panel="cruise" tabindex="-1" aria-labelledby="cruiseTitle">
 
   <section class="r-intro">
     <div class="r-intro-inner reveal">
-      <p class="eyebrow">Rhythm Ride · no trainer needed</p>
-      <h2 id="rhythmTitle">No trainer. <br /><em>No worries.</em></h2>
-      <p class="lede">Put your feet up. With an iPhone, an iPad or a gamepad, the islands are yours to wander at your own pace. Nobody is timing you, nothing is lost when you stop to look at the view, and every road leads somewhere nice.</p>
+      <p class="eyebrow">Chill Cruise · no trainer needed</p>
+      <h2 id="cruiseTitle">No trainer. <br /><em>No worries.</em></h2>
+      <p class="lede">Put your feet up. With an iPhone, an iPad or a gamepad, the islands are yours to wander at your own pace. Pick a road and see where it goes.</p>
       <ul class="promises">
-        <li><b>No watts to hold</b><span>Your thumbs set the pace</span></li>
-        <li><b>No clock to beat</b><span>Ride as long as you like</span></li>
-        <li><b>No wrong taps</b><span>A steady rhythm only adds</span></li>
+        <li><b>One button</b><span>Hold it to ride</span></li>
+        <li><b>One stick</b><span>Steer, sprint and brake</span></li>
+        <li><b>Four islands</b><span>No loading screens in between</span></li>
       </ul>
     </div>
   </section>
 
-  <!-- THE RHYTHM -->
-  <section class="tap" id="tap">
+  <!-- HOW IT PLAYS -->
+  <section class="tap" id="controls">
     <div class="tap-grid">
       <div class="tap-copy reveal">
-        <p class="eyebrow">The rhythm</p>
-        <h2>Your thumbs are the legs</h2>
-        <p class="lede">Tap left, right, left, right: one tap for each turn of the cranks. Your pace is the rider's cadence, and with the gear it sets the speed. Tap quicker to go faster, slower to ease off, just as on a real bike.</p>
+        <p class="eyebrow">How it plays</p>
+        <h2>Hold to ride, steer with your thumb</h2>
+        <p class="lede">Made for a phone in your hands. On iPad you can ride the same way, or prop it on the handlebars and train.</p>
         <ul class="ticks ticks-dark">
-          <li><b>Nothing is ever "off".</b> A tap is only measured against your own pace, and no tap costs you speed. Steady taps just grow your flow.</li>
-          <li><b>Find the groove.</b> After eight steady taps you are in the groove: a loose tap, or a glance away at the view, costs nothing.</li>
-          <li><b>Rest a thumb to cruise.</b> Hold a pad for half a second and the rider keeps your rhythm, hands free.</li>
-          <li><b>Gears you feel.</b> On a long climb in a big gear the pads turn gold: shift down, as you would on the road.</li>
-          <li><b>Thumbs or triggers.</b> On iPhone and iPad each half of the screen is a pedal, so you never have to aim. On a gamepad the triggers are the pedals.</li>
+          <li><b>Push the stick to sprint.</b> A sprint spends your stamina. Every level you reach makes the tank bigger and the sprint last longer.</li>
+          <li><b>Tuck in behind another rider</b> to save energy.</li>
+          <li><b>Race if you feel like it.</b> Rivals weave and draft, clubs ride together, and there is a time trial up the Brindle Brae.</li>
+          <li><b>Play it your way.</b> Touch, a gamepad or a keyboard.</li>
         </ul>
       </div>
-      <div class="tap-try reveal">
-        <div class="tapper js-only" id="tapper" role="group" aria-labelledby="tapperTitle">
-          <p class="tapper-title" id="tapperTitle">Try it: tap a rhythm</p>
-          <div class="tapper-stage">
-            <button class="tap-pad" type="button" data-side="L" aria-label="Left pedal (left arrow or Z)"><span>L</span></button>
-            <div class="tap-medal" aria-hidden="true">
-              <svg viewBox="0 0 120 120"><circle class="ring-bg" cx="60" cy="60" r="52" /><circle class="ring" id="flowRing" cx="60" cy="60" r="52" /></svg>
-              <b id="tapRpm">0</b><span>rpm</span>
-            </div>
-            <button class="tap-pad" type="button" data-side="R" aria-label="Right pedal (right arrow or X)"><span>R</span></button>
-          </div>
-          <p class="tapper-line" id="tapLine" aria-live="polite">Tap the pads in turn, or use ← → on a keyboard. Sound on.</p>
-          <div class="tapper-flow" aria-hidden="true"><span>Flow</span><i><em id="flowBar"></em></i><b id="flowName">Quiet</b></div>
-        </div>
-        <figure class="shot shot-tilt no-js-only">
-          <img src="assets/modes/rhythm.jpg" alt="Riding through Mossbrook with the thumb pads on either side of the screen and the cadence at 87 rpm" loading="lazy" width="1440" height="1080" />
-        </figure>
-      </div>
+      <figure class="shot shot-tilt reveal">
+        <img src="assets/shots/ride-roam.jpg" alt="Riding a cobbled lane past stone houses with green shutters in the early morning" loading="lazy" width="1200" height="1100" />
+      </figure>
     </div>
   </section>
 
@@ -326,19 +310,18 @@
   <section class="music" id="music">
     <div class="music-grid">
       <figure class="shot reveal">
-        <img src="assets/rhythm/riff.jpg" alt="A riff to tap, Double: left, left, right, right, over the cadence medallion at 90 rpm, In the groove" loading="lazy" width="640" height="600" />
-        <figcaption>A riff, if you fancy it: left, left, right, right.</figcaption>
+        <img src="assets/islands/emberkey.jpg" alt="Ember Key, where the songs are played on marimba and flute" loading="lazy" width="800" height="450" />
+        <figcaption>Ember Key: marimba and flute.</figcaption>
       </figure>
       <div class="music-copy reveal">
         <p class="eyebrow">The music</p>
-        <h2>The music <em>follows you</em></h2>
-        <p class="lede">Every note is made by the game as you ride, so the song can listen to you.</p>
+        <h2>Music that <em>rides with you</em></h2>
+        <p class="lede">Each island has its own songs on its own pair of instruments. They play while you pedal and fade away when you stop.</p>
         <ul class="music-list">
-          <li><b>Your taps play the tune.</b> Each tap sounds the song's melody note for that beat, and the band fills in between, as your answer.</li>
-          <li><b>The band keeps your time.</b> Its tempo eases onto your cadence and its beat is pulled onto your taps, so early or late is your own rubato.</li>
-          <li><b>Flow builds the song.</b> Soft chords first, then bass, then the melody, then the drums. Ride steadily and you reach the zone, where the chorus lands.</li>
-          <li><b>Riffs, if you like.</b> Now and then a pattern of lefts and rights appears. Tap it and the band answers with a fill; ignore it and nothing is lost.</li>
-          <li><b>Every island its own songs.</b> Six each: jigs and reels on Greenholm, shuffles and a waltz on Redmesa, a ländler and a polka on Highfell, calypso and soca on Ember Key. Dusk and night play softer.</li>
+          <li><b>Greenholm.</b> Violin and piano.</li>
+          <li><b>Redmesa.</b> Lap steel and Rhodes.</li>
+          <li><b>Highfell.</b> Cello and piano.</li>
+          <li><b>Ember Key.</b> Marimba and flute.</li>
         </ul>
       </div>
     </div>
@@ -352,7 +335,7 @@
       <p class="lede">Ride to a village, a lookout or a famous sight and its postcard drops into your book. There are 54 to find across the four islands, each one a picture the game took of the place itself.</p>
     </div>
     <div class="cards-stage reveal">
-      <img class="cards-book" src="assets/rhythm/postcard-book.jpg" alt="The postcard book open at Stiltwater, Ember Key, card 41 of 54" loading="lazy" width="1200" height="900" />
+      <img class="cards-book" src="assets/cruise/postcard-book.jpg" alt="The postcard book open at Stiltwater, Ember Key, card 41 of 54" loading="lazy" width="1200" height="900" />
       <ul class="cards-spread" aria-label="Some of the postcards">
         <li><img src="assets/postcards/herring_bay.jpg" alt="" loading="lazy" width="600" height="400" /><span>Herring Bay<small>Greenholm</small></span></li>
         <li><img src="assets/postcards/palmwater_oasis.jpg" alt="" loading="lazy" width="600" height="400" /><span>Palmwater Oasis<small>Redmesa</small></span></li>
@@ -378,7 +361,7 @@
         </ul>
       </div>
       <figure class="shot reveal">
-        <img src="assets/rhythm/meet.jpg" alt="Maren Holloway, the baker of Herring Bay, asks the rider to take warm sourdough loaves to Tomas at the harbour office" loading="lazy" width="1200" height="900" />
+        <img src="assets/cruise/meet.jpg" alt="Maren Holloway, the baker of Herring Bay, asks the rider to take warm sourdough loaves to Tomas at the harbour office" loading="lazy" width="1200" height="900" />
       </figure>
     </div>
   </section>
@@ -387,7 +370,7 @@
   <section class="folk pets" id="pets">
     <div class="folk-grid">
       <figure class="shot reveal">
-        <img src="assets/rhythm/pets-home.jpg" alt="A dog on its bed, a ginger cat, a sloth, a turtle and a pig in the garden of the rider's home, under a little roofed sign reading Pet friends with a name plate for each of them" loading="lazy" width="1200" height="900" />
+        <img src="assets/cruise/pets-home.jpg" alt="A dog on its bed, a ginger cat, a sloth, a turtle and a pig in the garden of the rider's home, under a little roofed sign reading Pet friends with a name plate for each of them" loading="lazy" width="1200" height="900" />
       </figure>
       <div class="folk-copy reveal">
         <p class="eyebrow">Pet friends</p>
@@ -395,7 +378,7 @@
         <p class="lede">A dog, a cat, a pig, a sloth and a turtle share your home on every island. The dog is with you from your first ride; the others come home one by one as you level up.</p>
         <ul class="ticks ticks-dark">
           <li><b>Everyone waits at home.</b> Every pet you have lives in the garden on each island, and they all look up when you roll past.</li>
-          <li><b>Pick who rides along.</b> Pet friends in the menu puts one of them in your basket, or nobody. They get livelier as your flow builds.</li>
+          <li><b>Pick who rides along.</b> Pet friends in the menu puts one of them in your basket, or nobody.</li>
           <li><b>Theirs to name.</b> Choose a name, a coat and its markings, the ears, and a collar, a bandana, a bow or a scarf.</li>
         </ul>
       </div>
@@ -410,7 +393,7 @@
     </div>
     <div class="easy-grid">
       <figure class="easy-pet reveal">
-        <img src="assets/rhythm/walk-pier.jpg" alt="The rider walking out along a wooden pier at golden hour, an angler at its end and red cliffs across the bay" loading="lazy" width="1200" height="900" />
+        <img src="assets/cruise/walk-pier.jpg" alt="The rider walking out along a wooden pier at golden hour, an angler at its end and red cliffs across the bay" loading="lazy" width="1200" height="900" />
       </figure>
       <article class="reveal"><h3>Company on the road</h3><p>Other cyclists share the lanes, and little cars and vans amble between the villages at an easy pace.</p></article>
       <article class="reveal"><h3>Get off and walk</h3><p>Step off at a door and go in: your own home on each island, and the bike shops in the villages.</p></article>
@@ -423,7 +406,7 @@
     <div>
       <p class="eyebrow">Got a smart trainer?</p>
       <h2>Power Ride brings the hills to your legs.</h2>
-      <p>Workouts, FTP tests, programmes and races measure real effort, so they wait for a smart trainer or a power meter. Everything on this side works with your thumbs.</p>
+      <p>Structured workouts, FTP tests and training plans set to your own power, on your own bike.</p>
     </div>
     <a class="btn btn-coral" href="#power" data-pick="power">See Power Ride <i aria-hidden="true">→</i></a>
   </aside>
@@ -504,7 +487,7 @@
   <div class="section-head reveal">
     <p class="eyebrow">Devices</p>
     <h2>On iPhone and iPad today. <br /><em>Steam later.</em></h2>
-    <p class="lede">One purchase covers iPhone and iPad, with your riders and rides kept in step through iCloud. A Steam version for Mac and PC is on the way.</p>
+    <p class="lede">Each purchase covers iPhone and iPad, with your riders and rides kept in step through iCloud. A Steam version for Mac and PC is on the way.</p>
   </div>
   <div class="device-stage reveal">
     <figure class="dev dev-mac"><img src="assets/devices/mac.webp" alt="Art of Cycling on a Mac" loading="lazy" width="1500" height="1000" /><figcaption>Mac · Steam, coming later</figcaption></figure>
@@ -517,8 +500,8 @@
 <section class="get" id="get">
   <div class="get-inner reveal">
     <img class="get-logo" src="assets/logo.png" alt="Art of Cycling" width="1111" height="519" />
-    <h2>Ride your first 15&nbsp;km free</h2>
-    <p class="lede">Then unlock the whole game with one in-app purchase. No subscription, no adverts. Plays offline, no account needed.</p>
+    <h2>Free to try</h2>
+    <p class="lede">Ride 10&nbsp;km free in Chill Cruise, or 20&nbsp;km free with a smart trainer. Then unlock the way you ride with a one-time purchase; Smart Trainer Pro includes Chill Cruise. No subscription, no adverts. Plays offline, no account needed.</p>
     <a class="appstore-badge big" href="https://apps.apple.com/app/id6846195700" aria-label="Download Art of Cycling on the App Store">
       <img src="assets/appstore-badge.svg" alt="Download on the App Store" width="120" height="40" />
     </a>
@@ -537,7 +520,7 @@
 <!-- The switch, kept in reach while reading about one mode (shown by site.js). -->
 <div class="mode-dock" id="modeDock" role="group" aria-label="Way to ride" hidden>
   <button type="button" data-pick="power" aria-pressed="false">Power Ride</button>
-  <button type="button" data-pick="rhythm" aria-pressed="false">Rhythm Ride</button>
+  <button type="button" data-pick="cruise" aria-pressed="false">Chill Cruise</button>
 </div>
 
 <div class="modal" id="trailer" aria-hidden="true">
@@ -546,6 +529,6 @@
 </div>
 <div class="modal" id="lightbox" aria-hidden="true"><button class="modal-close" aria-label="Close">×</button><img alt="" /></div>
 
-<script src="site.js?v=3"></script>
+<script src="site.js?v=4"></script>
 </body>
 </html>
