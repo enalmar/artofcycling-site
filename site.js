@@ -9,6 +9,23 @@
   $('#navLinks').addEventListener('click', () => menu(false));
   addEventListener('keydown', e => { if (e.key === 'Escape') menu(false); });
 
+  // The opening's two films: over their pictures once they can play, resting while out of sight. None with Reduce Motion or data saving.
+  const films = [...document.querySelectorAll('[data-film]')], pause = $('#heroPause');
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches && !navigator.connection?.saveData) {
+    let stopped = false, seen = true;
+    const run = () => films.forEach(v => { stopped || !seen ? v.pause() : v.play().catch(() => {}); });
+    const size = Math.min(innerWidth, innerHeight) <= 600 ? 720 : 1080;
+    films.forEach(v => {
+      v.muted = true; v.src = `${v.dataset.film}-${size}.mp4`;
+      v.addEventListener('playing', () => { v.classList.add('on'); pause.hidden = false; }, { once: true });
+    });
+    new IntersectionObserver(e => { seen = e.at(-1).isIntersecting; run(); }).observe($('.hero'));
+    pause.addEventListener('click', () => {
+      stopped = !stopped; run();
+      pause.classList.toggle('paused', stopped); pause.setAttribute('aria-label', stopped ? 'Play the films' : 'Pause the films');
+    });
+  }
+
   // Coggan's seven zones, as the game uses them.
   const Z = [[0, 55], [56, 75], [76, 90], [91, 105], [106, 120], [121, 150], [151]];
   const range = $('#ftpRange'), spans = document.querySelectorAll('#zones span');

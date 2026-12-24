@@ -37,10 +37,10 @@ p { text-wrap: pretty; }
 /* The opening: one world in two halves, thumbs and legs */
 .hero { position: relative; height: 100svh; min-height: 660px; max-height: 1100px; overflow: hidden; color: #fff; background: var(--cream); }
 .half { position: absolute; inset: 0; text-decoration: none; display: flex; align-items: flex-end; }
-.half img { position: absolute; top: 0; height: 100%; object-fit: cover; }
+.half :is(img, video) { position: absolute; top: 0; height: 100%; object-fit: cover; }
 .half::after { content: ''; position: absolute; inset: 0; background: linear-gradient(transparent 52%, rgba(20, 16, 52, .78) 88%); }
-.half-cruise { clip-path: polygon(0 0, calc(54% - 3px) 0, calc(46% - 3px) 100%, 0 100%); } .half-cruise img { left: 0; width: 54%; object-position: 62% 60%; }
-.half-power { clip-path: polygon(calc(54% + 3px) 0, 100% 0, 100% 100%, calc(46% + 3px) 100%); } .half-power img { right: 0; width: 54%; object-position: 50% 60%; }
+.half-cruise { clip-path: polygon(0 0, calc(54% - 3px) 0, calc(46% - 3px) 100%, 0 100%); } .half-cruise :is(img, video) { left: 0; width: 54%; object-position: 62% 60%; }
+.half-power { clip-path: polygon(calc(54% + 3px) 0, 100% 0, 100% 100%, calc(46% + 3px) 100%); } .half-power :is(img, video) { right: 0; width: 54%; object-position: 0 60%; }
 .half-text { position: relative; z-index: 1; width: 46%; padding: 0 var(--side) 128px; }
 .half-power .half-text { margin-left: 50%; padding-left: 0; }
 .half-text b { display: block; font: 700 clamp(2rem, 4.2vw, 3.6rem)/1.05 var(--ui); }
@@ -53,6 +53,11 @@ p { text-wrap: pretty; }
 .hero-get { position: absolute; z-index: 2; left: 0; right: 0; bottom: 26px; display: flex; justify-content: center; align-items: center; gap: 18px; pointer-events: none; }
 .hero-get > * { pointer-events: auto; } .hero-get p { font-size: 1.02rem; text-shadow: 0 1px 8px rgba(20, 12, 50, .9); }
 .badge { display: inline-block; border-radius: 12px; } .badge img { width: 176px; }
+
+.half video { opacity: 0; transition: opacity .6s; } .half video.on { opacity: 1; }
+.hero-pause { position: absolute; z-index: 3; right: 16px; bottom: 16px; width: 44px; height: 44px; border-radius: 50%; background: rgba(12, 42, 51, .55); color: #fff; }
+.hero-pause i { display: block; width: 14px; height: 16px; margin: auto; border: solid currentColor; border-width: 0 5px; }
+.hero-pause.paused i { width: 0; height: 0; border-width: 9px 0 9px 15px; border-color: transparent currentColor; transform: translateX(2px); }
 
 /* Scenes */
 .scene { padding: var(--gap) var(--side); color: var(--cream); }
@@ -180,17 +185,19 @@ p { text-wrap: pretty; }
 /* The opening on upright phones and tablets: one half above the other */
 @media (max-width: 860px) and (orientation: portrait) {
   .hero { min-height: 620px; }
-  .half img, .half-cruise img, .half-power img { left: 0; right: 0; width: 100%; height: 56%; }
-  .half-cruise { clip-path: polygon(0 0, 100% 0, 100% calc(47% - 3px), 0 calc(55% - 3px)); } .half-cruise img { object-position: 62% 100%; }
-  .half-power { clip-path: polygon(0 calc(55% + 3px), 100% calc(47% + 3px), 100% 100%, 0 100%); } .half-power img { top: auto; bottom: 0; object-position: 56% 40%; }
+  .half :is(img, video), .half-cruise :is(img, video), .half-power :is(img, video) { left: 0; right: 0; width: 100%; height: 56%; }
+  .half-cruise { clip-path: polygon(0 0, 100% 0, 100% calc(47% - 3px), 0 calc(55% - 3px)); } .half-cruise :is(img, video) { object-position: 62% 100%; }
+  .half-power { clip-path: polygon(0 calc(55% + 3px), 100% calc(47% + 3px), 100% 100%, 0 100%); } .half-power :is(img, video) { top: auto; bottom: 0; object-position: 56% 40%; }
   .half::after { background: linear-gradient(transparent 26%, rgba(20, 16, 52, .74) 46%); } .half-power::after { background: linear-gradient(transparent 62%, rgba(20, 16, 52, .86) 84%); }
   .half-text, .half-power .half-text { width: 100%; margin: 0; padding: 0 var(--side); position: absolute; left: 0; } .half-cruise .half-text { bottom: 54.5%; } .half-power .half-text { bottom: 96px; }
   .half-text b { font-size: 1.75rem; } .half-text span { font-size: 1rem; margin-top: 2px; }
   .hero-top { left: 16px; top: 8px; transform: none; } .hero-logo { width: 138px; margin: 0; } .hero h1 { display: none; }
+  .hero-pause { bottom: 158px; }
   .hero-get { bottom: 20px; gap: 12px; padding: 0 16px; } .badge img { width: 150px; } .hero-get p { font-size: .92rem; line-height: 1.35; }
 }
 @media (min-width: 561px) and (max-width: 860px) and (orientation: portrait) {
   .hero-top { left: var(--side); top: 40px; transform: none; } .hero-logo { width: 200px; margin: 0; }
+  .half-cruise :is(img, video) { object-position: 50% 25%; } .hero-pause { bottom: 16px; }
   .half-text b { font-size: 2.4rem; } .half-text span { font-size: 1.15rem; }
 }
 /* ... and on a phone held sideways */

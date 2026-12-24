@@ -7,7 +7,9 @@ trainer). Everything is visible to everyone; `site.js` only does the menu, the F
 the main page, `page.css` the text pages. When a stylesheet or script changes, raise its `?v=`.
 
 The pictures in `assets/v2` come from the game itself. They are cut by `Marketing/website/pictures.py` in the game's repo:
-`python3 pictures.py <this folder>`. The other pictures and films in `assets` show versions before 1.0.5 and are not used,
+`python3 pictures.py <this folder>`. The two films of the opening (`film-cruise`, `film-power`, 1080 for large screens, 720 for
+phones) and the pictures under them come from `films.py` beside it. With Reduce Motion or data saving only the pictures show.
+The other pictures and films in `assets` show versions before 1.0.5 and are not used,
 except the logo, the App Store badge, the icons and `assets/map/ring.jpg`.
 
 The Power Ride photo slot (`data-photo-slot="zwift-ride-ipad"` in index.html) waits for the owner's own photo of the

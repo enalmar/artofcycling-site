@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="site.css?v=6" />
+  <link rel="stylesheet" href="site.css?v=7" />
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -61,11 +61,13 @@
 <main>
 <section class="hero" id="top">
   <a class="half half-cruise" href="#cruise">
-    <img src="assets/v2/hero-cruise-900.webp" srcset="assets/v2/hero-cruise-900.webp 900w, assets/v2/hero-cruise-1500.webp 1500w" sizes="(max-width: 860px) 100vw, 54vw" alt="A rider on a green bike by a meadow, a dog in the basket" width="900" height="937" />
+    <img src="assets/v2/hero-cruise-1440.webp" alt="A rider and their dog ride along a meadow path, a village behind them" width="1440" height="1440" fetchpriority="high" />
+    <video data-film="assets/v2/film-cruise" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
     <span class="half-text"><b>With your thumbs</b><span>Chill Cruise: wander, make friends, stop for the view.</span></span>
   </a>
   <a class="half half-power" href="#power">
-    <img src="assets/v2/hero-power-900.webp" srcset="assets/v2/hero-power-900.webp 900w, assets/v2/hero-power-1500.webp 1500w" sizes="(max-width: 860px) 100vw, 54vw" alt="A rider low over the handlebars on a mountain road" width="900" height="759" />
+    <img src="assets/v2/hero-power-1440.webp" alt="A rider on a road bike climbs through pines and flowers under a mountain" width="1440" height="1440" fetchpriority="high" />
+    <video data-film="assets/v2/film-power" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
     <span class="half-text"><b>With your legs</b><span>Power Ride: your own bike on a smart trainer, with workouts and plans.</span></span>
   </a>
   <div class="hero-top">
@@ -73,6 +75,7 @@
     <h1>Four handmade islands to ride</h1>
   </div>
   <div class="hero-get"><a class="badge" href="https://apps.apple.com/app/id6846195700" aria-label="Download Art of Cycling on the App Store"><img src="assets/appstore-badge.svg" alt="Download on the App Store" width="120" height="40" /></a><p>Free to try, no subscription</p></div>
+  <button class="hero-pause" id="heroPause" type="button" hidden aria-label="Pause the films"><i></i></button>
 </section>
 
 <section class="modes" id="modes">
@@ -313,6 +316,6 @@
 </div></footer>
 
 <dialog class="box" id="lightbox" aria-label="Picture"><img alt="" /><button type="button">Close</button></dialog>
-<script src="site.js?v=6"></script>
+<script src="site.js?v=7"></script>
 </body>
 </html>
