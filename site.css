@@ -41,6 +41,7 @@ p { text-wrap: pretty; }
 .half::after { content: ''; position: absolute; inset: 0; background: linear-gradient(transparent 52%, rgba(20, 16, 52, .78) 88%); }
 .half-cruise { clip-path: polygon(0 0, calc(54% - 3px) 0, calc(46% - 3px) 100%, 0 100%); } .half-cruise :is(img, video) { left: 0; width: 54%; object-position: 62% 60%; }
 .half-power { clip-path: polygon(calc(54% + 3px) 0, 100% 0, 100% 100%, calc(46% + 3px) 100%); } .half-power :is(img, video) { right: 0; width: 54%; object-position: 0 60%; }
+.half-cruise { background: #b98bb0; } .half-power { background: #6f7fb0; }   /* until the pictures are there */
 .half-text { position: relative; z-index: 1; width: 46%; padding: 0 var(--side) 128px; }
 .half-power .half-text { margin-left: 50%; padding-left: 0; }
 .half-text b { display: block; font: 700 clamp(2rem, 4.2vw, 3.6rem)/1.05 var(--ui); }

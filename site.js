@@ -19,7 +19,8 @@
       v.muted = true; v.src = `${v.dataset.film}-${size}.mp4`;
       v.addEventListener('playing', () => { v.classList.add('on'); pause.hidden = false; }, { once: true });
     });
-    new IntersectionObserver(e => { seen = e.at(-1).isIntersecting; run(); }).observe($('.hero'));
+    const start = () => new IntersectionObserver(e => { seen = e.at(-1).isIntersecting; run(); }).observe($('.hero'));
+    document.readyState === 'complete' ? start() : addEventListener('load', start);   // the pictures come first
     pause.addEventListener('click', () => {
       stopped = !stopped; run();
       pause.classList.toggle('paused', stopped); pause.setAttribute('aria-label', stopped ? 'Play the films' : 'Pause the films');
