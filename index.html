@@ -1,25 +1,24 @@
 <!DOCTYPE html>
-<html lang="en" class="no-js">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Art of Cycling: an open-world cycling game for iPhone and iPad</title>
-  <meta name="description" content="An open-world cycling game for iPhone and iPad. Ride four hand-made islands with one thumb, or on your own bike with a smart trainer. No subscription.">
+  <meta name="description" content="An open-world cycling game for iPhone and iPad. Ride four handmade islands with your thumbs, or with your legs on a smart trainer: workouts, plans and FTP tests. No subscription.">
 <meta name="apple-itunes-app" content="app-id=6846195700">
 <link rel="canonical" href="https://artofcycling.enalmar.uk/">
-  <meta property="og:title" content="Art of Cycling: ride four hand-made islands" />
-  <meta property="og:description" content="Cruise with one thumb, or ride your own bike on a smart trainer. On iPhone and iPad." />
-  <meta property="og:image" content="https://artofcycling.enalmar.uk/assets/shots/og.jpg" />
+  <meta property="og:title" content="Art of Cycling: ride four handmade islands" />
+  <meta property="og:description" content="Ride with your thumbs, or with your legs on a smart trainer. On iPhone and iPad." />
+  <meta property="og:image" content="https://artofcycling.enalmar.uk/assets/v2/og.jpg" />
   <meta property="og:url" content="https://artofcycling.enalmar.uk/" />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="theme-color" content="#06252c" />
+  <meta name="theme-color" content="#0c2a33" />
   <link rel="icon" href="assets/icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Arvo:wght@700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="site.css?v=5" />
-  <script>document.documentElement.className = 'js';</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="site.css?v=6" />
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -27,9 +26,9 @@
  "name": "Art of Cycling",
  "applicationCategory": "GameApplication",
  "operatingSystem": "iOS 18.0 or later",
- "description": "An open-world cycling game for iPhone and iPad. Ride four hand-made islands with one thumb, or on your own bike with a smart trainer. No subscription.",
+ "description": "An open-world cycling game for iPhone and iPad. Ride four handmade islands with your thumbs, or with your legs on a smart trainer: workouts, plans and FTP tests. No subscription.",
  "url": "https://artofcycling.enalmar.uk/",
- "image": "https://artofcycling.enalmar.uk/assets/shots/og.jpg",
+ "image": "https://artofcycling.enalmar.uk/assets/v2/og.jpg",
  "downloadUrl": "https://apps.apple.com/app/id6846195700",
  "offers": {
   "@type": "Offer",
@@ -45,490 +44,275 @@
 </script>
 </head>
 <body>
-
 <a class="skip" href="#modes">Skip to the two ways to ride</a>
 
 <header class="nav" id="nav">
-  <a href="#top" class="nav-brand" aria-label="Art of Cycling, back to the top"><img src="assets/logo.png" alt="Art of Cycling" width="1111" height="519" /></a>
+  <a href="#top" class="nav-brand" aria-label="Art of Cycling, back to the top"><img src="assets/logo.png" alt="" width="1111" height="519" /></a>
   <nav class="nav-links" id="navLinks" aria-label="Sections">
-    <a href="#modes">Ways to ride</a>
-    <a href="#ftp" data-mode="power">Fitness</a>
-    <a href="#plans" data-mode="power">Plans</a>
-    <a href="#setup" data-mode="power">Your setup</a>
-    <a href="#controls" data-mode="cruise">How it plays</a>
-    <a href="#music" data-mode="cruise">Music</a>
-    <a href="#islanders" data-mode="cruise">Islanders</a>
-    <a href="#islands">The islands</a>
-    <a href="#gallery">Gallery</a>
+    <a href="#islands">Islands</a>
+    <a href="#cruise">Chill Cruise</a>
+    <a href="#power">Power Ride</a>
+    <a href="#gallery">Pictures</a>
   </nav>
-  <a class="nav-cta" href="https://apps.apple.com/app/id6846195700" data-appstore>App Store</a>
+  <a class="nav-cta" href="https://apps.apple.com/app/id6846195700">App Store</a>
   <button class="nav-burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
 </header>
 
-<!-- HERO: video and the big logo -->
+<main>
 <section class="hero" id="top">
-  <video class="hero-video" autoplay muted loop playsinline poster="assets/shots/hero.jpg">
-    <source src="assets/video/hero_loop.mp4" type="video/mp4" />
-  </video>
-  <div class="hero-scrim"></div>
-  <div class="hero-inner">
+  <a class="half half-cruise" href="#cruise">
+    <img src="assets/v2/hero-cruise-900.webp" srcset="assets/v2/hero-cruise-900.webp 900w, assets/v2/hero-cruise-1500.webp 1500w" sizes="(max-width: 860px) 100vw, 54vw" alt="A rider on a green bike by a meadow, a dog in the basket" width="900" height="937" />
+    <span class="half-text"><b>With your thumbs</b><span>Chill Cruise: wander, make friends, stop for the view.</span></span>
+  </a>
+  <a class="half half-power" href="#power">
+    <img src="assets/v2/hero-power-900.webp" srcset="assets/v2/hero-power-900.webp 900w, assets/v2/hero-power-1500.webp 1500w" sizes="(max-width: 860px) 100vw, 54vw" alt="A rider low over the handlebars on a mountain road" width="900" height="759" />
+    <span class="half-text"><b>With your legs</b><span>Power Ride: your own bike on a smart trainer, with workouts and plans.</span></span>
+  </a>
+  <div class="hero-top">
     <img class="hero-logo" src="assets/logo.png" alt="Art of Cycling" width="1111" height="519" />
-    <h1 class="hero-title">Four hand-made islands <br />to ride.</h1>
-    <p class="hero-sub">With one thumb, or on your own bike and a smart trainer.</p>
-    <div class="hero-ctas">
-      <a class="appstore-badge" href="https://apps.apple.com/app/id6846195700" aria-label="Download Art of Cycling on the App Store">
-        <img src="assets/appstore-badge.svg" alt="Download on the App Store" width="120" height="40" />
-      </a>
-      <button class="btn btn-glass" id="trailerBtn">
-        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20"/></svg>
-        Watch the trailer
-      </button>
-    </div>
+    <h1>Four handmade islands to ride</h1>
   </div>
-  <a href="#modes" class="hero-scroll" aria-label="Scroll down to the two ways to ride"><span></span></a>
+  <div class="hero-get"><a class="badge" href="https://apps.apple.com/app/id6846195700" aria-label="Download Art of Cycling on the App Store"><img src="assets/appstore-badge.svg" alt="Download on the App Store" width="120" height="40" /></a><p>Free to try, no subscription</p></div>
 </section>
 
-<!-- CHOOSE YOUR MODE -->
-<section class="modes" id="modes" aria-labelledby="modesTitle">
-  <div class="world-head reveal">
-      <p class="eyebrow">Choose how you ride</p>
-      <h2 id="modesTitle" class="world-title">One world, <br /><em>two game modes.</em></h2>
-  </div>
-  <div class="mode-pick">
-    <a class="mode-card mode-power" href="#power" data-pick="power" aria-describedby="powerSum">
-      <span class="mode-img"><img src="assets/modes/power.jpg" alt="Power Ride: a Sweet Spot workout in ERG mode on a Highfell climb, showing 143 of 176 watts and an 11 per cent grade" width="1440" height="1080" /></span>
-      <span class="mode-body">
-        <span class="mode-tag">Mode 1 · With a smart trainer</span>
-        <span class="mode-name">Power Ride</span>
-        <span class="mode-sum" id="powerSum">Your own bike on a smart trainer. Every climb you see, your legs feel. Workouts, plans and races set to your FTP.</span>
-        <span class="mode-points">
-          <span><b>Feel every hill.</b> The trainer pushes back on each climb and eases off on the way down.</span>
-          <span><b>Train with a purpose.</b> Workouts, FTP tests, training plans and races.</span>
-          <span><b>You need</b> a smart trainer or a power meter, and your bike.</span>
-        </span>
-        <span class="mode-go">Read about Power Ride <i aria-hidden="true">→</i></span>
-      </span>
-    </a>
-    <a class="mode-card mode-cruise" href="#cruise" data-pick="cruise" aria-describedby="cruiseSum">
-      <span class="mode-img"><img src="assets/modes/cruise.jpg" alt="Riding a cobbled village street at dusk with a dog in the basket" width="1200" height="900" /></span>
-      <span class="mode-body">
-        <span class="mode-tag">Mode 2 · No trainer needed</span>
-        <span class="mode-name">Chill Cruise</span>
-        <span class="mode-sum" id="cruiseSum">One button, one stick. Hold to ride, steer with your thumb, and see where the road goes.</span>
-        <span class="mode-points">
-          <span><b>Easy to pick up.</b> Push the stick to sprint, or tuck in behind another rider to save energy.</span>
-          <span><b>Wander and collect.</b> Postcards, islanders to befriend, parcels to deliver and pets to bring along.</span>
-          <span><b>You need</b> just an iPhone or an iPad. Gamepads and keyboards work too.</span>
-        </span>
-        <span class="mode-go">Read about Chill Cruise <i aria-hidden="true">→</i></span>
-      </span>
-    </a>
-  </div>
-  <p class="mode-hint js-only" id="modeHint">Pick a way to ride to read on, or scroll down for the islands.</p>
-</section>
-
-<!-- ============================ POWER RIDE ============================ -->
-<div class="mode-panel panel-power" id="power" data-panel="power" tabindex="-1" aria-labelledby="powerTitle">
-
-  <section class="p-intro">
-    <div class="p-intro-grid">
-      <div class="p-intro-copy reveal">
-        <p class="eyebrow">Power Ride · with a smart trainer</p>
-        <h2 id="powerTitle">The hills come <br /><em>to your legs.</em></h2>
-        <p class="lede">Art of Cycling began as a training tool. Clip in on your own bike, and the islands' every gradient becomes resistance under your pedals while your watts move the rider, metre for metre.</p>
-        <ul class="ticks">
-          <li>Gradient and road surface sent to your trainer as you ride</li>
-          <li>ERG workouts, FTP tests, programmes and races, all set to your FTP</li>
-          <li>Power, cadence and heart rate on screen, with your gears on the bars</li>
-          <li>Each island's songs play while you pedal and fade away when you stop</li>
-        </ul>
-      </div>
-      <!-- PHOTO SLOT (owner's photo to come): the game running on the owner's own iPad, mounted on their own Zwift Ride.
-           Replace the stand-in below with <img src="assets/power/zwift-ride-ipad.jpg" ...> and remove .photo-slot-note.
-           Do not use a manufacturer's product photo or a made-up mock-up here. -->
-      <figure class="photo-slot reveal" data-photo-slot="zwift-ride-ipad">
-        <img src="assets/setup/setup.jpg" alt="Art of Cycling on iPad: a Sweet Spot workout in ERG mode on Ember Key" loading="lazy" width="1400" height="1050" />
-        <span class="photo-slot-note">Photo coming soon: the game on an iPad, on a Zwift Ride</span>
-        <figcaption>Made and ridden on a Wahoo KICKR CORE under a Zwift Ride, with the iPad on the bars.</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <!-- FTP -->
-  <section class="ftp" id="ftp">
-    <div class="ftp-grid">
-      <div class="ftp-copy reveal">
-        <p class="eyebrow">Fitness &amp; training</p>
-        <h2>The game adapts to your fitness through <em>Functional Threshold Power</em>.</h2>
-        <p class="lede">Your FTP is the highest power you can hold for about an hour. It is the one number that describes your cycling fitness, and in Power Ride everything is built on it.</p>
-        <ol class="steps">
-          <li><b>Measure it.</b> Take the short ramp test in the game, a minute at a time until you can't go on, or the classic 20-minute test.</li>
-          <li><b>Or just type it in.</b> Already know your FTP? Enter it in your rider profile and skip the test.</li>
-          <li><b>Everything follows.</b> Your training zones, the workout targets sent to your trainer in ERG mode, the pace of the club rides and the strength of every race rival.</li>
-        </ol>
-      </div>
-      <div class="ftp-visual reveal">
-        <div class="ftp-card">
-          <p class="ftp-label">Your FTP</p>
-          <p class="ftp-value"><span id="ftpVal">240</span><small>W</small></p>
-          <input class="js-only" type="range" min="120" max="400" value="240" step="5" id="ftpRange" aria-label="Try an FTP, in watts" />
-          <div class="zones" id="zones">
-            <div class="zone"><b>Z1</b><i style="background:#8a94a6;width:40%">Recovery</i><span>0–132 W</span></div>
-            <div class="zone"><b>Z2</b><i style="background:#3d8ec9;width:49%">Endurance</i><span>134–180 W</span></div>
-            <div class="zone"><b>Z3</b><i style="background:#3d9e63;width:58%">Tempo</i><span>182–216 W</span></div>
-            <div class="zone"><b>Z4</b><i style="background:#e5b422;width:67%">Threshold</i><span>218–252 W</span></div>
-            <div class="zone"><b>Z5</b><i style="background:#ee8a3c;width:76%">VO2 max</i><span>254–288 W</span></div>
-            <div class="zone"><b>Z6</b><i style="background:#e2553f;width:85%">Anaerobic</i><span>290–360 W</span></div>
-            <div class="zone"><b>Z7</b><i style="background:#9b4fb8;width:94%">Sprint</i><span>362+ W</span></div>
-          </div>
-          <p class="ftp-note"><span class="js-only">Drag to try an FTP: the zones the game rides you in move with it.</span><span class="no-js-only">The seven training zones for an FTP of 240 W.</span></p>
+<section class="modes" id="modes">
+  <div class="wrap">
+    <h2>One world,<br />two game modes.</h2>
+    <div class="mode-pair">
+      <article class="mode violet" id="controls">
+        <div class="mode-pic"><img src="assets/v2/cruise-1000.webp" srcset="assets/v2/cruise-1000.webp 1000w, assets/v2/cruise-2000.webp 2000w" sizes="(max-width: 860px) 94vw, 50vw" alt="Chill Cruise on an iPhone: a stick on the left, the pedal ring on the right, riding through Herring Bay at dusk" width="2868" height="1320" loading="lazy" /></div>
+        <div class="mode-text">
+          <h3>Chill Cruise</h3>
+          <p>Hold the ring to pedal and steer with the stick. Push it forward to sprint, pull it back to brake.</p>
+          <dl><dt>You need</dt><dd>An iPhone or iPad. Gamepads and keyboards work too.</dd><dt>Free to try</dt><dd>10 km</dd></dl>
+          <p class="more"><a href="#cruise">See Chill Cruise</a></p>
         </div>
+      </article>
+      <article class="mode indigo">
+        <div class="mode-pic"><img src="assets/v2/power-1000.webp" srcset="assets/v2/power-1000.webp 1000w, assets/v2/power-2000.webp 2000w" sizes="(max-width: 860px) 94vw, 50vw" alt="Power Ride on an iPhone: 197 of 198 watts, 9 minutes 50 left and 86 rpm on a snowy pass" width="2868" height="1320" loading="lazy" /></div>
+        <div class="mode-text">
+          <h3>Power Ride</h3>
+          <p>Your own bike on a smart trainer. Your watts move the rider, and every climb you see, you feel.</p>
+          <dl><dt>You need</dt><dd>A Bluetooth smart trainer, your bike and an iPhone or iPad.</dd><dt>Free to try</dt><dd>20 km</dd></dl>
+          <p class="more"><a href="#power">See Power Ride</a></p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="isles" id="islands">
+  <div class="wrap">
+    <h2>Four islands, one ring of roads</h2>
+    <p class="lead">Sea bridges join them, and there are no loading screens in between. Both ways to ride share every road.</p>
+  </div>
+  <div class="isle-row">
+    <article class="isle"><img src="assets/v2/isle-greenholm-900.webp" alt="A rider with a dog in the basket by a meadow on Greenholm" width="900" height="1190" loading="lazy" /><div><h3>Greenholm</h3><p>Cobbled harbour towns, pine woods and your farmhouse.</p></div></article>
+    <article class="isle"><img src="assets/v2/isle-redmesa-900.webp" alt="A rider with a cat in the basket among the clay houses of Redmesa" width="900" height="1190" loading="lazy" /><div><h3>Redmesa</h3><p>Red mesas, stone arches, dunes and a palm oasis.</p></div></article>
+    <article class="isle"><img src="assets/v2/isle-highfell-900.webp" alt="A rider and a dog in front of the chalets of Highfell" width="900" height="1190" loading="lazy" /><div><h3>Highfell</h3><p>Snowy hairpins, a high pass and a shore road cut into the cliffs.</p></div></article>
+    <article class="isle"><img src="assets/v2/isle-emberkey-900.webp" alt="A rider on a red trike by the sea on Ember Key, a dog standing behind" width="900" height="1190" loading="lazy" /><div><h3>Ember Key</h3><p>Stilt villages, coral keys and a zigzag road up a sleeping volcano.</p></div></article>
+  </div>
+  <div class="map">
+    <figure><img src="assets/map/ring.jpg" alt="The map of the islands, joined in a ring by bridges" loading="lazy" width="1400" height="1013" />
+      <b style="left:22%;top:12%">Greenholm</b><b style="left:26%;top:75%">Redmesa</b><b style="left:55%;top:8%">Ember Key</b><b style="left:66%;top:88%">Highfell</b></figure>
+    <div id="music">
+      <h3>A whole day in 24 minutes</h3>
+      <p>The sun comes up, the light turns gold, and the lamps come on in the villages. Each island has songs of its own; they play while you pedal and fade when you stop.</p>
+      <dl class="songs"><dt>Greenholm</dt><dd>violin and piano</dd><dt>Redmesa</dt><dd>lap steel and Rhodes</dd><dt>Highfell</dt><dd>cello and piano</dd><dt>Ember Key</dt><dd>marimba and flute</dd></dl>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CHILL CRUISE: five scenes ================= -->
+<div id="cruise">
+<section class="view" id="easy">
+  <picture><source media="(max-width: 860px)" srcset="assets/v2/view-tall-900.webp" /><img src="assets/v2/view-1600.webp" srcset="assets/v2/view-1600.webp 1600w, assets/v2/view-2560.webp 2560w" sizes="100vw" alt="A rider and a small dog sit on a bench above the valley of Timberwick in the evening light" width="2868" height="1320" loading="lazy" /></picture>
+  <div class="view-text"><div>
+    <span class="which">Chill Cruise</span>
+    <h2>Stop for<br />the view</h2>
+    <p class="lead">There are 25 benches on the islands. Take your helmet off and sit down with your pet for as long as you like.</p>
+  </div></div>
+</section>
+<div class="seats"><div class="wrap"><ul>
+  <li><img src="assets/v2/bench-heron_water-852.webp" alt="The view from the bench: Heron Water, Greenholm" width="852" height="392" loading="lazy" /><span>Heron Water, Greenholm</span></li>
+  <li><img src="assets/v2/bench-boat-852.webp" alt="The view from the bench: The Key Road, Ember Key" width="852" height="392" loading="lazy" /><span>The Key Road, Ember Key</span></li>
+  <li><img src="assets/v2/bench-jetty-852.webp" alt="The view from the bench: Gullhaven’s jetty, Greenholm" width="852" height="392" loading="lazy" /><span>Gullhaven’s jetty, Greenholm</span></li>
+</ul></div></div>
+
+<section class="scene blue" id="islanders">
+  <div class="wrap">
+    <h2>Make friends on the way</h2>
+    <div class="frame" style="margin-top:38px"><img src="assets/v2/friends-1000.webp" srcset="assets/v2/friends-1000.webp 1000w, assets/v2/friends-2000.webp 2000w" sizes="(max-width: 860px) 94vw, 1180px" alt="Finlay Gale, the lighthouse keeper of Gullhaven, waves. He says: Finlay Gale. I light the lighthouse. You must be the new postman." width="2868" height="1320" loading="lazy" /></div>
+    <div class="trio">
+      <div><h3>24 islanders with stories</h3><p>They talk differently as they get to know you, from a new face to an old friend.</p></div>
+      <div><h3>A story on every island</h3><p>Each comes with a long ride, and lights to answer at dusk.</p></div>
+      <div><h3>Something to carry</h3><p>138 islanders have names and trades, and the courier board never empties.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="scene clay" id="home">
+  <div class="wrap">
+    <h2>A home on every island</h2>
+    <p class="lead">Lean the bike on the wall and go in. At Fernhill and Canyon Rest you can walk about, light the fire and lie on the bed.</p>
+    <div class="rooms">
+      <div class="frame"><img src="assets/v2/home-1000.webp" srcset="assets/v2/home-1000.webp 1000w, assets/v2/home-2000.webp 2000w" sizes="(max-width: 860px) 94vw, 1180px" alt="The rider in a rocking chair by the fire at Fernhill, a dog on the hearth rug" width="2868" height="1320" loading="lazy" /></div>
+      <div class="frame"><img src="assets/v2/window-1000.webp" alt="The rider on the window seat at Fernhill at night" width="1000" height="460" loading="lazy" /></div>
+      <div class="frame"><img src="assets/v2/hammock-1000.webp" alt="The rider in the hammock at Canyon Rest" width="1000" height="460" loading="lazy" /></div>
+    </div>
+  </div>
+</section>
+
+<section class="scene ochre" id="pets">
+  <div class="wrap beside">
+    <div>
+      <h2>Bring the dog</h2>
+      <div class="stack duo-text">
+        <div><h3>Five pets</h3><p>A dog, a cat, a pig, a sloth or a turtle rides along. Name them, and pick a coat and a scarf.</p></div>
+        <div><h3>19 bikes</h3><p>Road, gravel, a tandem, a penny-farthing, an ice-cream trike, a handcycle, and the Big Little Trike with your pet standing behind you.</p></div>
+        <div id="postcards"><h3>Something to keep</h3><p>54 postcards to collect, and an album for the pictures you take together.</p></div>
       </div>
     </div>
-    <div class="adapts reveal">
-      <article><h3>Races</h3><p>Ten rivals over 5, 15 or 20 km, set round your FTP: some to beat, some to chase.</p></article>
-      <article><h3>Club rides</h3><p>Easy, steady or hard, over flat, rolling or hilly routes, at a pace taken from your power.</p></article>
-      <article><h3>Workouts</h3><p>Every interval is a share of your FTP, held for you by the trainer in ERG mode.</p></article>
-      <article><h3>Challenges</h3><p>The Brindle Brae time trial, missions and achievements measured against you, not a stranger.</p></article>
-    </div>
-  </section>
+    <div class="frame"><img src="assets/v2/trike-1000.webp" srcset="assets/v2/trike-1000.webp 1000w, assets/v2/trike-1500.webp 1500w" sizes="(max-width: 860px) 94vw, 50vw" alt="A rider on the Big Little Trike on Pelican Quay, the dog standing behind with its paws on their back" width="1500" height="1000" loading="lazy" /></div>
+  </div>
+</section>
 
-  <!-- PLANS -->
-  <section class="plans" id="plans">
-    <div class="section-head reveal">
-      <p class="eyebrow">Programmes</p>
-      <h2>A plan for every goal</h2>
-      <p class="lede">Eleven training plans and about 170 structured workouts, written from the well-known coaching protocols and ridden on the islands. Each plan builds week by week, with recovery weeks and FTP tests along the way.</p>
+<section class="scene teal" id="races">
+  <div class="wrap">
+    <h2>First to the flag?</h2>
+    <div class="frame" style="margin-top:38px"><img src="assets/v2/flag-1000.webp" srcset="assets/v2/flag-1000.webp 1000w, assets/v2/flag-2000.webp 2000w" sizes="(max-width: 860px) 94vw, 1180px" alt="Two riders dash along a sandy sea road towards the flags" width="2868" height="1320" loading="lazy" /></div>
+    <div class="trio">
+      <div><h3>Ring your bell</h3><p>Pull up beside a rider you meet and race them to the flag.</p></div>
+      <div><h3>Tuck in</h3><p>Ride behind another rider to save your strength for the sprint.</p></div>
+      <div><h3>Join the club</h3><p>Races, club rides and a time trial up the Brindle Brae, whenever you feel like it.</p></div>
     </div>
-    <div class="plan-grid" id="planGrid">
-      <article class="plan reveal" style="--c:#3d8ec9"><p class="wk">4 weeks · Endurance</p><h3>Zone 2 Starter</h3><p>Four gentle weeks of easy, steady riding: the best way to begin.</p></article>
-      <article class="plan reveal" style="--c:#3d8ec9"><p class="wk">4 weeks · Endurance</p><h3>Island Base Builder</h3><p>Easy spins, Zone 2 and a first taste of tempo and sweet spot, ending with a ramp test.</p></article>
-      <article class="plan reveal" style="--c:#ee8a3c"><p class="wk">3 weeks · FTP</p><h3>FTP Booster Express</h3><p>Three time-crunched weeks: a ramp test, sweet spot and VO2 sessions, and a re-test.</p></article>
-      <article class="plan reveal" style="--c:#ee8a3c"><p class="wk">6 or 8 weeks · FTP</p><h3>FTP Builder</h3><p>Sweet spot, then threshold and VO2, with an FTP test at each end.</p></article>
-      <article class="plan reveal" style="--c:#e5b422"><p class="wk">8 to 12 weeks · Threshold</p><h3>Sweet Spot &amp; Threshold</h3><p>Sweet spot turning into threshold: the steady road to a stronger FTP.</p></article>
-      <article class="plan reveal" style="--c:#e2553f"><p class="wk">10 weeks · VO2 max</p><h3>VO2 &amp; Climbing Block</h3><p>Climbing strength, then VO2 max work, built for the hairpins of Highfell.</p></article>
-      <article class="plan reveal" style="--c:#e2553f"><p class="wk">4 weeks · Climbing</p><h3>Kestrel Pass Climber</h3><p>Sweet spot, over-unders and threshold for the hairpins, closing with a 20-minute test.</p></article>
-      <article class="plan reveal" style="--c:#3d9e63"><p class="wk">6 or 8 weeks · Short rides</p><h3>Time-Crunched</h3><p>25 to 45 minute rides that still make you fitter.</p></article>
-      <article class="plan reveal" style="--c:#14707e"><p class="wk">52 weeks · Endurance</p><h3>A Year Round the Islands</h3><p>Twelve months from foundation to peak, with a recovery week in every four.</p></article>
-      <article class="plan reveal" style="--c:#9b4fb8"><p class="wk">12 to 36 weeks · Pregnancy</p><h3>Staying Active in Pregnancy</h3><p>Easy, chatty riding by trimester, ridden by feel and ending at your due date.</p></article>
-      <article class="plan reveal" style="--c:#9b4fb8"><p class="wk">12 weeks · Postnatal</p><h3>Back on the Bike After Baby</h3><p>Twelve gentle weeks back to riding after birth, once you have the all-clear.</p></article>
-    </div>
-    <div class="workout-cats reveal" aria-label="Workouts by kind">
-      <span>Endurance<b>85</b></span><span>Tempo<b>17</b></span><span>VO2 max<b>16</b></span><span>Sweet spot<b>13</b></span><span>Threshold<b>12</b></span><span>Anaerobic<b>12</b></span><span>Cadence drills<b>12</b></span><span>Mixed<b>12</b></span><span>Climbing<b>11</b></span><span>Recovery<b>6</b></span><span>FTP tests<b>2</b></span>
-    </div>
-  </section>
-
-  <!-- SETUP -->
-  <section class="setup" id="setup">
-    <div class="section-head reveal">
-      <p class="eyebrow light">Your setup</p>
-      <h2>Connect what you have</h2>
-      <p class="lede">A smart trainer gives the full experience, but a power meter will do. Everything connects over Bluetooth, straight from your iPhone or iPad.</p>
-    </div>
-    <div class="setup-list setup-wide reveal">
-      <article class="kit kit-best">
-        <span class="kit-tag">Best</span>
-        <h3>Smart trainer</h3>
-        <p>Bluetooth FTMS trainers such as the Wahoo KICKR CORE, which the game is made and tested on. The game sets the resistance for every hill and every interval.</p>
-      </article>
-      <article class="kit">
-        <span class="kit-tag kit-new">New · in testing</span>
-        <h3>Tacx trainers (FE-C)</h3>
-        <p>Supported over Bluetooth and still being proven on the hardware. Tell us how yours rides.</p>
-      </article>
-      <article class="kit">
-        <span class="kit-tag kit-new">New · in testing</span>
-        <h3>Classic trainer + power meter</h3>
-        <p>Your power meter's watts drive the rider. You set the resistance with your gears.</p>
-      </article>
-      <article class="kit">
-        <span class="kit-tag kit-new">New · in testing</span>
-        <h3>Classic trainer + speed &amp; cadence sensor</h3>
-        <p>Watts estimated from your wheel speed on the trainer's power curve. A simple way to start.</p>
-      </article>
-      <article class="kit">
-        <span class="kit-tag kit-new">New · in testing</span>
-        <h3>Heart-rate monitor</h3>
-        <p>Chest straps and arm bands over Bluetooth, shown live next to your power and cadence.</p>
-      </article>
-      <article class="kit">
-        <span class="kit-tag kit-new">New · in testing</span>
-        <h3>Zwift Ride and handlebar controls</h3>
-        <p>Built to shift, steer and pick your road at every fork from the bars. The Zwift Ride's buttons are still being proven on the hardware.</p>
-      </article>
-    </div>
-    <p class="setup-note reveal">Only the KICKR CORE has been ridden for real so far. The rest follow the published Bluetooth standards, and we are testing them now: write to <a href="mailto:support@enalmar.uk">support@enalmar.uk</a> if anything misbehaves.</p>
-  </section>
-
-  <aside class="switch-card switch-to-cruise" aria-label="Switch to Chill Cruise">
-    <div>
-      <p class="eyebrow">No trainer tonight?</p>
-      <h2>Chill Cruise needs one thumb.</h2>
-      <p>Hold to ride, steer with the stick, collect postcards and meet the islanders, from the sofa.</p>
-    </div>
-    <a class="btn btn-teal" href="#cruise" data-pick="cruise">See Chill Cruise <i aria-hidden="true">→</i></a>
-  </aside>
+  </div>
+</section>
 </div>
 
-<!-- ============================ CHILL CRUISE ============================ -->
-<div class="mode-panel panel-cruise" id="cruise" data-panel="cruise" tabindex="-1" aria-labelledby="cruiseTitle">
+<!-- ================= POWER RIDE: five scenes ================= -->
+<div id="power">
+<!-- data-photo-slot="zwift-ride-ipad": waits for the owner's own photo of the game on their iPad on their Zwift Ride -->
+<section class="view climb" id="fitness">
+  <picture><img src="assets/v2/climb-1200.webp" srcset="assets/v2/climb-1200.webp 1200w, assets/v2/climb-2160.webp 2160w" sizes="100vw" alt="A rider climbs a road between walls of snow to the top of the pass on Highfell" width="2160" height="1350" loading="lazy" /></picture>
+  <div class="view-text"><div>
+    <span class="which">Power Ride</span>
+    <h2>Feel<br />every climb</h2>
+    <p class="lead">The road tips up, and your trainer pushes back. Over the top it lets go, and you roll down the other side.</p>
+  </div></div>
+</section>
+<div class="seats"><div class="wrap trio">
+  <div><h3>Real gradients</h3><p>The slope and the road surface go to your trainer as you ride.</p></div>
+  <div><h3>Your own power</h3><p>Your watts move the rider, on every road of all four islands.</p></div>
+  <div><h3>Gears</h3><p>Shift on screen, or from the bars with a Zwift Ride controller.</p></div>
+</div></div>
 
-  <section class="r-intro">
-    <div class="r-intro-inner reveal">
-      <p class="eyebrow">Chill Cruise · no trainer needed</p>
-      <h2 id="cruiseTitle">No trainer. <br /><em>No worries.</em></h2>
-      <p class="lede">Put your feet up. With an iPhone, an iPad or a gamepad, the islands are yours to wander at your own pace. Pick a road and see where it goes.</p>
-      <ul class="promises">
-        <li><b>One button</b><span>Hold it to ride</span></li>
-        <li><b>One stick</b><span>Steer, sprint and brake</span></li>
-        <li><b>Four islands</b><span>No loading screens in between</span></li>
-      </ul>
+<section class="scene indigo" id="workouts">
+  <div class="wrap">
+    <h2>Workouts with somewhere to go</h2>
+    <div class="frame" style="margin-top:38px"><img src="assets/v2/power-desert-1000.webp" srcset="assets/v2/power-desert-1000.webp 1000w, assets/v2/power-desert-2000.webp 2000w" sizes="(max-width: 860px) 94vw, 1180px" alt="A workout on Redmesa: 197 of 198 watts, 9 minutes 52 to go, 87 rpm, on target" width="2868" height="1320" loading="lazy" /></div>
+    <div class="trio">
+      <div><h3>Three big numbers</h3><p>Power, time left and cadence, large enough to read from the saddle.</p></div>
+      <div><h3>More than 170 workouts</h3><p>In ERG mode the trainer holds the target for you. You keep the pedals turning.</p></div>
+      <div><h3>Only 20 minutes?</h3><p>Pick a short ride of 15 to 25 minutes.</p></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- HOW IT PLAYS -->
-  <section class="tap" id="controls">
-    <div class="tap-grid">
-      <div class="tap-copy reveal">
-        <p class="eyebrow">How it plays</p>
-        <h2>Hold to ride, steer with your thumb</h2>
-        <p class="lede">Made for a phone in your hands. On iPad you can ride the same way, or prop it on the handlebars and train.</p>
-        <ul class="ticks ticks-dark">
-          <li><b>Push the stick to sprint.</b> A sprint spends your stamina. Every level you reach makes the tank bigger and the sprint last longer.</li>
-          <li><b>Tuck in behind another rider</b> to save energy.</li>
-          <li><b>Race if you feel like it.</b> Rivals weave and draft, clubs ride together, and there is a time trial up the Brindle Brae.</li>
-          <li><b>Play it your way.</b> Touch, a gamepad or a keyboard.</li>
-        </ul>
-      </div>
-      <figure class="shot shot-tilt reveal">
-        <img src="assets/shots/ride-roam.jpg" alt="Riding a cobbled lane past stone houses with green shutters in the early morning" loading="lazy" width="1200" height="1100" />
-      </figure>
-    </div>
-  </section>
-
-  <!-- THE MUSIC -->
-  <section class="music" id="music">
-    <div class="music-grid">
-      <figure class="shot reveal">
-        <img src="assets/islands/emberkey.jpg" alt="Ember Key, where the songs are played on marimba and flute" loading="lazy" width="800" height="450" />
-        <figcaption>Ember Key: marimba and flute.</figcaption>
-      </figure>
-      <div class="music-copy reveal">
-        <p class="eyebrow">The music</p>
-        <h2>Music that <em>rides with you</em></h2>
-        <p class="lede">Each island has its own songs on its own pair of instruments. They play while you pedal and fade away when you stop.</p>
-        <ul class="music-list">
-          <li><b>Greenholm.</b> Violin and piano.</li>
-          <li><b>Redmesa.</b> Lap steel and Rhodes.</li>
-          <li><b>Highfell.</b> Cello and piano.</li>
-          <li><b>Ember Key.</b> Marimba and flute.</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- POSTCARDS -->
-  <section class="cards" id="postcards">
-    <div class="section-head reveal">
-      <p class="eyebrow">Postcards</p>
-      <h2>Collect the islands</h2>
-      <p class="lede">Ride to a village, a lookout or a famous sight and its postcard drops into your book. There are 54 to find across the four islands, each one a picture the game took of the place itself.</p>
-    </div>
-    <div class="cards-stage reveal">
-      <img class="cards-book" src="assets/cruise/postcard-book.jpg" alt="The postcard book open at Stiltwater, Ember Key, card 41 of 54" loading="lazy" width="1200" height="900" />
-      <ul class="cards-spread" aria-label="Some of the postcards">
-        <li><img src="assets/postcards/herring_bay.jpg" alt="" loading="lazy" width="600" height="400" /><span>Herring Bay<small>Greenholm</small></span></li>
-        <li><img src="assets/postcards/palmwater_oasis.jpg" alt="" loading="lazy" width="600" height="400" /><span>Palmwater Oasis<small>Redmesa</small></span></li>
-        <li><img src="assets/postcards/east_cape.jpg" alt="" loading="lazy" width="600" height="400" /><span>East Cape<small>Highfell</small></span></li>
-        <li><img src="assets/postcards/long_key.jpg" alt="" loading="lazy" width="600" height="400" /><span>Long Key<small>Ember Key</small></span></li>
-        <li><img src="assets/postcards/shore_galleries.jpg" alt="" loading="lazy" width="600" height="400" /><span>Shore Galleries<small>Highfell</small></span></li>
-        <li><img src="assets/postcards/gulch.jpg" alt="" loading="lazy" width="600" height="400" /><span>The Gulch<small>Redmesa</small></span></li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ISLANDERS AND COURIERS -->
-  <section class="folk" id="islanders">
-    <div class="folk-grid">
-      <div class="folk-copy reveal">
-        <p class="eyebrow">Islanders &amp; parcels</p>
-        <h2>Neighbours who <em>remember you</em></h2>
-        <p class="lede">Every village has its own people: 158 of them, each with a name, a trade and their own way of saying hello. Pull up beside someone for a chat; the wheels keep turning while you talk.</p>
-        <ul class="ticks ticks-dark">
-          <li><b>Friends, slowly.</b> From new face to best friend in five steps. Greetings change with how well they know you, the hour and what you last did for them.</li>
-          <li><b>Errands of their own.</b> The baker needs her loaves at the harbour office; her second favour waits until you are friends.</li>
-          <li><b>A courier board that never empties.</b> Parcels between villages, now and then a rush job, a fragile one or a long haul across the island. You won't run out.</li>
-        </ul>
-      </div>
-      <figure class="shot reveal">
-        <img src="assets/cruise/meet.jpg" alt="Maren Holloway, the baker of Herring Bay, asks the rider to take warm sourdough loaves to Tomas at the harbour office" loading="lazy" width="1200" height="900" />
-      </figure>
-    </div>
-  </section>
-
-  <!-- PET FRIENDS -->
-  <section class="folk pets" id="pets">
-    <div class="folk-grid">
-      <figure class="shot reveal">
-        <img src="assets/cruise/pets-home.jpg" alt="A dog on its bed, a ginger cat, a sloth, a turtle and a pig in the garden of the rider's home, under a little roofed sign reading Pet friends with a name plate for each of them" loading="lazy" width="1200" height="900" />
-      </figure>
-      <div class="folk-copy reveal">
-        <p class="eyebrow">Pet friends</p>
-        <h2>A basket for <em>a best friend</em></h2>
-        <p class="lede">A dog, a cat, a pig, a sloth and a turtle share your home on every island. The dog is with you from your first ride; the others come home one by one as you level up.</p>
-        <ul class="ticks ticks-dark">
-          <li><b>Everyone waits at home.</b> Every pet you have lives in the garden on each island, and they all look up when you roll past.</li>
-          <li><b>Pick who rides along.</b> Pet friends in the menu puts one of them in your basket, or nobody.</li>
-          <li><b>Theirs to name.</b> Choose a name, a coat and its markings, the ears, and a collar, a bandana, a bow or a scarf.</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- TAKE IT EASY -->
-  <section class="easy" id="easy">
-    <div class="section-head reveal">
-      <p class="eyebrow">Take it easy</p>
-      <h2>Small joys along the way</h2>
-    </div>
-    <div class="easy-grid">
-      <figure class="easy-pet reveal">
-        <img src="assets/cruise/walk-pier.jpg" alt="The rider walking out along a wooden pier at golden hour, an angler at its end and red cliffs across the bay" loading="lazy" width="1200" height="900" />
-      </figure>
-      <article class="reveal"><h3>Company on the road</h3><p>Other cyclists share the lanes, and little cars and vans amble between the villages at an easy pace.</p></article>
-      <article class="reveal"><h3>Get off and walk</h3><p>Step off at a door and go in: your own home on each island, and the bike shops in the villages.</p></article>
-      <article class="reveal"><h3>Club rides for everyone</h3><p>Every island has its clubs. Join a group ride at an easy, steady or hard pace, trainer or not.</p></article>
-      <article class="reveal"><h3>Sunrise to lanterns</h3><p>A whole day passes in 24 minutes. The light turns gold, then blue, and the villages light up at night.</p></article>
-    </div>
-  </section>
-
-  <aside class="switch-card switch-to-power" aria-label="Switch to Power Ride">
+<section class="scene teal" id="ftp">
+  <div class="wrap ftp" style="margin-top:0">
     <div>
-      <p class="eyebrow">Got a smart trainer?</p>
-      <h2>Power Ride brings the hills to your legs.</h2>
-      <p>Structured workouts, FTP tests and training plans set to your own power, on your own bike.</p>
+      <h2>Set to your fitness</h2>
+      <p class="lead">FTP is the highest power you can hold for about an hour. Measure yours with a ramp test or a 20-minute test, or type it in if you know it.</p>
+      <p class="lead">Your zones, every workout and the pace of the club rides follow from it.</p>
     </div>
-    <a class="btn btn-coral" href="#power" data-pick="power">See Power Ride <i aria-hidden="true">→</i></a>
-  </aside>
+    <div class="ftp-card">
+      <p class="ftp-value"><span id="ftpVal">240</span><small>W</small></p>
+      <input type="range" min="100" max="400" value="240" step="5" id="ftpRange" aria-label="Try an FTP, in watts" />
+      <div id="zones">
+        <div class="zone"><i style="background:#b9c0cc;width:34%">Recovery</i><span>0–132 W</span></div>
+        <div class="zone"><i style="background:#86c0ea;width:44%">Endurance</i><span>134–180 W</span></div>
+        <div class="zone"><i style="background:#8fd19f;width:54%">Tempo</i><span>182–216 W</span></div>
+        <div class="zone"><i style="background:#ffd25e;width:64%">Threshold</i><span>218–252 W</span></div>
+        <div class="zone"><i style="background:#ffb070;width:74%">VO2 max</i><span>254–288 W</span></div>
+        <div class="zone"><i style="background:#ff9384;width:86%">Anaerobic</i><span>290–360 W</span></div>
+        <div class="zone"><i style="background:#d9a3ec;width:98%">Sprint</i><span>362+ W</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="scene green" id="plans">
+  <div class="wrap plans" style="margin-top:0">
+    <h2>Eleven plans, week by week</h2>
+    <p class="lead">Each builds up, eases off to recover, and tests your FTP along the way.</p>
+    <ul>
+      <li><b>Zone 2 Starter</b><span>4 weeks</span><p>Easy, steady riding: the best way to begin.</p></li>
+      <li><b>Island Base Builder</b><span>4 weeks</span><p>Zone 2 and a first taste of tempo and sweet spot.</p></li>
+      <li><b>FTP Booster Express</b><span>3 weeks</span><p>Sweet spot and VO2, with a ramp test before and after.</p></li>
+      <li><b>FTP Builder</b><span>6 or 8 weeks</span><p>Sweet spot, then threshold and VO2.</p></li>
+      <li><b>Sweet Spot &amp; Threshold</b><span>8 to 12 weeks</span><p>The steady road to a stronger FTP.</p></li>
+      <li><b>VO2 &amp; Climbing Block</b><span>10 weeks</span><p>Climbing strength first, then VO2 max.</p></li>
+      <li><b>Kestrel Pass Climber</b><span>4 weeks</span><p>Over-unders and threshold for the hairpins.</p></li>
+      <li><b>Time-Crunched</b><span>6 or 8 weeks</span><p>Rides of 25 to 45 minutes.</p></li>
+      <li><b>A Year Round the Islands</b><span>52 weeks</span><p>From foundation to peak, with a recovery week in every four.</p></li>
+      <li><b>Staying Active in Pregnancy</b><span>12 to 36 weeks</span><p>Easy riding by trimester, ridden by feel.</p></li>
+      <li><b>Back on the Bike After Baby</b><span>12 weeks</span><p>A gentle return, once you have the all-clear.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="scene blue" id="setup">
+  <div class="wrap" id="trainers">
+    <h2>Connect what you have</h2>
+    <p class="lead">Everything connects over Bluetooth, straight from your iPhone or iPad.</p>
+    <div class="gear">
+      <div><h3>What we ride ourselves</h3><p>Developed with the Wahoo KICKR CORE and the Zwift Ride controller. The game speaks Bluetooth FTMS, the standard most smart trainers use.</p></div>
+      <div><h3>What may connect too</h3><p>Other FTMS trainers, Tacx (FE-C), power meters, speed and cadence sensors and heart-rate straps. We have not tested them.</p></div>
+      <div><h3>Try yours before you pay</h3><p>The first 20 km are free, so you can see how your trainer behaves.</p></div>
+      <div><h3>Something not right?</h3><p>Write to <a href="mailto:support@enalmar.uk">support@enalmar.uk</a> and tell us which trainer you ride.</p></div>
+    </div>
+  </div>
+</section>
 </div>
 
-<!-- ============================ FOR EVERYONE ============================ -->
-
-<!-- THE MAP WITH CALLOUTS -->
-<section class="islands" id="islands">
-  <div class="section-head reveal">
-    <p class="eyebrow light">The Four Isles · whichever way you ride</p>
-    <h2>Four islands. One ring of roads.</h2>
-    <p class="lede">Ride from one island to the next over sea bridges, with no loading screens. The sun rises and sets as you go, and the lanterns come on in the villages at night.</p>
-  </div>
-  <div class="map-stage reveal" id="mapStage">
-    <img class="map-img" src="assets/map/ring.jpg" alt="The map of the Four Isles: Greenholm, Redmesa, Highfell and Ember Key" width="1400" height="1013" />
-    <svg class="map-lines" id="mapLines" aria-hidden="true"></svg>
-    <button class="pin" data-island="highfell" data-x="66" data-y="58" aria-label="Highfell"></button>
-    <button class="pin" data-island="emberkey" data-x="56" data-y="17" aria-label="Ember Key"></button>
-    <button class="pin" data-island="greenholm" data-x="31" data-y="26" aria-label="Greenholm"></button>
-    <button class="pin" data-island="redmesa" data-x="38" data-y="52" aria-label="Redmesa"></button>
-
-    <article class="callout" data-for="highfell" data-side="br">
-      <img src="assets/islands/highfell.jpg" alt="Highfell" loading="lazy" width="800" height="450" />
-      <div><h3>Highfell <small>the mountain island</small></h3>
-      <p>Snowy hairpins up to a high pass, chalets and a chairlift, and a shore road cut into the cliffs above the sea.</p></div>
-    </article>
-    <article class="callout" data-for="emberkey" data-side="tr">
-      <img src="assets/islands/emberkey.jpg" alt="Ember Key" loading="lazy" width="800" height="450" />
-      <div><h3>Ember Key <small>the tropical island</small></h3>
-      <p>Stilt villages and spice markets, coral keys and causeways, and a zigzag road up a sleeping volcano.</p></div>
-    </article>
-    <article class="callout" data-for="greenholm" data-side="tl">
-      <img src="assets/islands/greenholm.jpg" alt="Greenholm" loading="lazy" width="800" height="450" />
-      <div><h3>Greenholm <small>the forest island</small></h3>
-      <p>Cobbled harbour towns, pine woods and misty valleys, with your farmhouse home at the end of the lane.</p></div>
-    </article>
-    <article class="callout" data-for="redmesa" data-side="bl">
-      <img src="assets/islands/redmesa.jpg" alt="Redmesa" loading="lazy" width="800" height="450" />
-      <div><h3>Redmesa <small>the desert island</small></h3>
-      <p>Red mesas and stone arches, dunes and canyons, and a palm oasis where the road ends at the water.</p></div>
-    </article>
+<section class="shots" id="gallery">
+  <div class="wrap">
+    <h2>From sunrise to lamplight</h2>
+    <div class="shot-grid" id="galleryGrid">
+      <button type="button" class="big" aria-label="Enlarge: Pelican Quay on Ember Key in the late sun"><img src="assets/v2/g-quay-800.webp" data-full="assets/v2/g-quay-1500.webp" alt="Pelican Quay on Ember Key in the late sun" width="800" height="533" loading="lazy" /></button>
+      <button type="button" class="big" aria-label="Enlarge: Hearthfell on Highfell, a dog in the basket"><img src="assets/v2/g-hearth-800.webp" data-full="assets/v2/g-hearth-1500.webp" alt="Hearthfell on Highfell, a dog in the basket" width="800" height="533" loading="lazy" /></button>
+      <button type="button" aria-label="Enlarge: A lane through the woods at Fernhollow"><img src="assets/v2/g-fernhollow-800.webp" data-full="assets/v2/g-fernhollow-1500.webp" alt="A lane through the woods at Fernhollow" width="800" height="533" loading="lazy" /></button>
+      <button type="button" aria-label="Enlarge: Herring Bay by lamplight"><img src="assets/v2/g-herring-night-800.webp" data-full="assets/v2/g-herring-night-1500.webp" alt="Herring Bay by lamplight" width="800" height="533" loading="lazy" /></button>
+      <button type="button" aria-label="Enlarge: Palmwater on Redmesa"><img src="assets/v2/g-palmwater-800.webp" data-full="assets/v2/g-palmwater-1500.webp" alt="Palmwater on Redmesa" width="800" height="533" loading="lazy" /></button>
+      <button type="button" aria-label="Enlarge: Timberwick after dark"><img src="assets/v2/g-timberwick-800.webp" data-full="assets/v2/g-timberwick-1500.webp" alt="Timberwick after dark" width="800" height="533" loading="lazy" /></button>
+      <button type="button" aria-label="Enlarge: The timbered houses of Alder Cove at dusk"><img src="assets/v2/g-cove-800.webp" data-full="assets/v2/g-cove-1500.webp" alt="The timbered houses of Alder Cove at dusk" width="800" height="533" loading="lazy" /></button>
+      <button type="button" aria-label="Enlarge: The main street of Juniper Wells"><img src="assets/v2/g-juniper-800.webp" data-full="assets/v2/g-juniper-1500.webp" alt="The main street of Juniper Wells" width="800" height="533" loading="lazy" /></button>
+      <button type="button" class="big" aria-label="Enlarge: Stiltwater under the first stars"><img src="assets/v2/g-stiltwater-800.webp" data-full="assets/v2/g-stiltwater-1500.webp" alt="Stiltwater under the first stars" width="800" height="533" loading="lazy" /></button>
+      <button type="button" class="big" aria-label="Enlarge: Over the sea bridge, cat in the basket"><img src="assets/v2/g-bridge-800.webp" data-full="assets/v2/g-bridge-1500.webp" alt="Over the sea bridge, cat in the basket" width="800" height="533" loading="lazy" /></button>
+    </div>
   </div>
 </section>
 
-<!-- GALLERY -->
-<section class="gallery" id="gallery">
-  <div class="section-head reveal">
-    <p class="eyebrow light">Gallery</p>
-    <h2>From sunrise to the lanterns</h2>
-  </div>
-  <div class="gallery-grid" id="galleryGrid">
-    <div class="w4 reveal"><img src="assets/shots/01_balcony.jpg" alt="The Shore Road on Highfell at sunrise" loading="lazy" width="1200" height="900" /></div>
-    <div class="w2 reveal"><img src="assets/shots/03_keys.jpg" alt="The Key Road on Ember Key at dusk" loading="lazy" width="1200" height="900" /></div>
-    <div class="w2 reveal"><img src="assets/shots/04_traverse.jpg" alt="A winding road on Highfell at dusk" loading="lazy" width="1200" height="900" /></div>
-    <div class="w3 reveal"><img src="assets/shots/06_herring.jpg" alt="Herring Bay at dusk" loading="lazy" width="1200" height="900" /></div>
-    <div class="w3 reveal"><img src="assets/shots/07_ridge.jpg" alt="Redmesa at sunrise" loading="lazy" width="1200" height="900" /></div>
-    <div class="w2 reveal"><img src="assets/shots/08_juniper.jpg" alt="Juniper by night" loading="lazy" width="1200" height="900" /></div>
-    <div class="w2 reveal"><img src="assets/shots/x_zigzag.jpg" alt="The Ember Zigzag at dusk" loading="lazy" width="1200" height="900" /></div>
-    <div class="w2 reveal"><img src="assets/shots/09_kettle.jpg" alt="Kettle on a summer morning" loading="lazy" width="1200" height="900" /></div>
-    <div class="w3 reveal"><img src="assets/shots/x_bridge.jpg" alt="A bridge on Greenholm" loading="lazy" width="1200" height="900" /></div>
-    <div class="w3 reveal"><img src="assets/shots/x_stilt.jpg" alt="Stiltwater at night" loading="lazy" width="1200" height="900" /></div>
-  </div>
-</section>
-
-<!-- BIKES -->
-<section class="bikes" id="bikes">
-  <div class="section-head reveal">
-    <p class="eyebrow">The garage</p>
-    <h2>Twelve kinds of bike</h2>
-    <p class="lede">Road, gravel and aero bikes, cargo bikes, a tandem, a penny-farthing and an ice-cream trike. Paint them, swap wheels and parts, and bring a companion along.</p>
-  </div>
-  <img class="bikes-lineup reveal" src="assets/bikes/lineup.jpg" alt="The bikes of Art of Cycling" loading="lazy" width="1400" height="875" />
-</section>
-
-<!-- DEVICES -->
-<section class="devices" id="devices">
-  <div class="section-head reveal">
-    <p class="eyebrow">Devices</p>
-    <h2>On iPhone and iPad today. <br /><em>Steam later.</em></h2>
-    <p class="lede">Each purchase covers iPhone and iPad, with your riders and rides kept in step through iCloud. A Steam version for Mac and PC is on the way.</p>
-  </div>
-  <div class="device-stage reveal">
-    <figure class="dev dev-mac"><img src="assets/devices/mac.webp" alt="Art of Cycling on a Mac" loading="lazy" width="1500" height="1000" /><figcaption>Mac · Steam, coming later</figcaption></figure>
-    <figure class="dev dev-ipad"><img src="assets/devices/ipad.webp" alt="Art of Cycling on iPad" loading="lazy" width="1100" height="843" /><figcaption>iPad</figcaption></figure>
-    <figure class="dev dev-iphone"><img src="assets/devices/iphone.webp" alt="Art of Cycling on iPhone" loading="lazy" width="1000" height="490" /><figcaption>iPhone</figcaption></figure>
-  </div>
-</section>
-
-<!-- GET IT -->
 <section class="get" id="get">
-  <div class="get-inner reveal">
-    <img class="get-logo" src="assets/logo.png" alt="Art of Cycling" width="1111" height="519" />
-    <h2>Free to try</h2>
-    <p class="lede">Ride 10&nbsp;km free in Chill Cruise, or 20&nbsp;km free with a smart trainer. Then unlock the way you ride with a one-time purchase; Smart Trainer Pro includes Chill Cruise. No subscription, no adverts. Plays offline, no account needed.</p>
-    <a class="appstore-badge big" href="https://apps.apple.com/app/id6846195700" aria-label="Download Art of Cycling on the App Store">
-      <img src="assets/appstore-badge.svg" alt="Download on the App Store" width="120" height="40" />
-    </a>
-    <p class="get-note">For iPhone and iPad. Steam for Mac and PC is coming later.</p>
-  </div>
+  <picture><source media="(max-width: 860px)" srcset="assets/v2/hearthfell-tall-900.webp" /><img src="assets/v2/hearthfell-1600.webp" srcset="assets/v2/hearthfell-1600.webp 1600w, assets/v2/hearthfell-2880.webp 2880w" sizes="100vw" alt="A rider with a dog in the basket under the clock tower of Hearthfell" width="5760" height="2469" loading="lazy" /></picture>
+  <div class="get-in"><div>
+    <h2>Pick a road</h2>
+    <p>Ride 10&nbsp;km free in Chill Cruise and 20&nbsp;km free with a smart trainer. Then unlock the way you ride with a one-time purchase. Smart Trainer Pro includes Chill Cruise.</p>
+    <p>No subscription, no adverts. Plays offline, no account needed.</p>
+    <p><a class="badge" href="https://apps.apple.com/app/id6846195700" aria-label="Download Art of Cycling on the App Store"><img src="assets/appstore-badge.svg" alt="Download on the App Store" width="120" height="40" /></a></p>
+    <p>For iPhone and iPad with iOS 18 or later. Steam for Mac and PC is coming later.</p>
+  </div></div>
 </section>
+</main>
 
-<footer class="foot">
+<footer class="foot"><div class="wrap">
   <img src="assets/logo.png" alt="Art of Cycling" width="1111" height="519" />
-  <nav aria-label="Footer"><a href="support.html">Support</a>
-      <a href="indoor-cycling-game.html">Indoor cycling game</a>
-      <a href="https://enalmar.uk/">More apps by en·al·mar</a><a href="privacy.html">Privacy</a><a href="mailto:support@enalmar.uk">support@enalmar.uk</a></nav>
+  <nav aria-label="Footer"><a href="support.html">Support</a><a href="indoor-cycling-game.html">Indoor cycling game</a><a href="https://enalmar.uk/">More apps by en·al·mar</a><a href="privacy.html">Privacy</a><a href="mailto:support@enalmar.uk">support@enalmar.uk</a></nav>
   <p>© 2026 Art of Cycling. Zwift Ride, Wahoo, KICKR and Tacx are trademarks of their owners; Art of Cycling is not affiliated with them. Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc. App Store is a service mark of Apple Inc.</p>
-</footer>
+</div></footer>
 
-<!-- The switch, kept in reach while reading about one mode (shown by site.js). -->
-<div class="mode-dock" id="modeDock" role="group" aria-label="Way to ride" hidden>
-  <button type="button" data-pick="power" aria-pressed="false">Power Ride</button>
-  <button type="button" data-pick="cruise" aria-pressed="false">Chill Cruise</button>
-</div>
-
-<div class="modal" id="trailer" aria-hidden="true">
-  <button class="modal-close" aria-label="Close">×</button>
-  <video controls playsinline preload="none" poster="assets/shots/hero.jpg"><source src="assets/video/trailer.mp4" type="video/mp4" /></video>
-</div>
-<div class="modal" id="lightbox" aria-hidden="true"><button class="modal-close" aria-label="Close">×</button><img alt="" /></div>
-
-<script src="site.js?v=4"></script>
+<dialog class="box" id="lightbox" aria-label="Picture"><img alt="" /><button type="button">Close</button></dialog>
+<script src="site.js?v=6"></script>
 </body>
 </html>
