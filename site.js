@@ -1,4 +1,4 @@
-// Art of Cycling site: the bar, the FTP zones, the picture viewer.
+// Art of Cycling site: the bar, the two opening films, the picture viewer.
 (() => {
   const $ = s => document.querySelector(s);
   const nav = $('#nav'), burger = $('#burger');
@@ -26,16 +26,6 @@
       pause.classList.toggle('paused', stopped); pause.setAttribute('aria-label', stopped ? 'Play the films' : 'Pause the films');
     });
   }
-
-  // Coggan's seven zones, as the game uses them.
-  const Z = [[0, 55], [56, 75], [76, 90], [91, 105], [106, 120], [121, 150], [151]];
-  const range = $('#ftpRange'), spans = document.querySelectorAll('#zones span');
-  const draw = () => {
-    const f = +range.value, w = p => Math.round(f * p / 100);
-    $('#ftpVal').textContent = f;
-    Z.forEach(([lo, hi], i) => { spans[i].textContent = hi ? `${w(lo)}–${w(hi)} W` : `${w(lo)}+ W`; });
-  };
-  range.addEventListener('input', draw); draw();
 
   const box = $('#lightbox'), big = $('#lightbox img');
   $('#galleryGrid').addEventListener('click', e => {

@@ -1,4 +1,4 @@
-/* Text pages (support, privacy, the indoor cycling page): one readable column. */
+/* Text pages (support, privacy): one readable column. */
 .doc-page { background: var(--paper); color: var(--ink); min-height: 100vh; }
 .doc-head { background: var(--ink); color: var(--cream); display: flex; align-items: center; justify-content: space-between; padding: 14px max(20px, calc(50vw - 360px)); }
 .doc-brand img { height: 46px; width: auto; display: block; }
